@@ -569,3 +569,20 @@ U5 and U7 were quoted from abstracts only. Before either is sealed, a legal full
   6. U4.
   7. U5.
   8. Pathway-map bump.
+
+### 2026-12-08: T19b done: "not distinguishable"; the raf_null line is closed
+- **Gates.** G1 passed (63% of reactions changed; 55% after hub deletion). G2's false-positive arm passed (1 of 20). G2's power arm failed in both directions: within the pre-registered plant budget, no plant reached ±30%. No code bug was found, and the budget was not enlarged after the failure.
+- **Real run (sealed in 63233f0 before any real-null maxRAF).**
+  - The observed maxRAF of 1,357 is inside B: median 1,427, range 1,315-1,551, p≤ = 0.10.
+  - It is below N1s, the same null without atom balance: median 2,535.
+  - B0 and C also put it inside.
+  - Sealed verdict: **"not distinguishable"**. Descriptively, atom balance accounts for the old N1 gap, but the failed power arm blocks "artefact confirmed".
+  - The withdrawn sentence stays withdrawn, and there is no T19c.
+- **Ranked list (unblocked).**
+  1. K7 (decisive follow-up to K6; needs the `workflow` scope or AWS within the cap).
+  2. K6 jackknife J (laptop).
+  3. U2.
+  4. U3.
+  5. U4.
+  6. U5.
+  7. Pathway-map bump.

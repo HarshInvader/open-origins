@@ -1,0 +1,23 @@
+{
+ "fp_flagged": 1,
+ "fp_pass": true,
+ "power": {
+  "high": {
+   "n": 10,
+   "reached_dose": 0,
+   "flagged_right": 0,
+   "flagged_wrong": 0,
+   "invariants_ok": true,
+   "pass": false
+  },
+  "low": {
+   "n": 10,
+   "reached_dose": 0,
+   "flagged_right": 0,
+   "flagged_wrong": 0,
+   "invariants_ok": true,
+   "pass": false
+  }
+ },
+ "note": "flags and counts only; sizes in t19b_g2_sizes.jsonl, unopened until the seal"
+}

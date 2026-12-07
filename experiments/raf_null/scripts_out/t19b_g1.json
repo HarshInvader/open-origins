@@ -1,0 +1,61 @@
+{
+ "identity_maxRAF": 1357,
+ "movable": 5588,
+ "excluded": {
+  "molecule_on_both_sides": 140,
+  "no_definite_stub": 126,
+  "unbalanced_as_deposited": 140,
+  "pooling": 45
+ },
+ "movable_B0": 4254,
+ "hub_drop_set_size": 103,
+ "mixing_curve": {
+  "1": {
+   "share_changed_1a": 0.23108797049571536,
+   "jaccard_1a": 0.6253581491305239,
+   "share_changed_1b": 0.19755661501787844
+  },
+  "2": {
+   "share_changed_1a": 0.34173988502006725,
+   "jaccard_1a": 0.49149198251307247,
+   "share_changed_1b": 0.29489868891537546
+  },
+  "5": {
+   "share_changed_1a": 0.4845102505694761,
+   "jaccard_1a": 0.348115043251762,
+   "share_changed_1b": 0.4191418355184744
+  },
+  "10": {
+   "share_changed_1a": 0.5712767111400369,
+   "jaccard_1a": 0.2736069372565881,
+   "share_changed_1b": 0.4946543504171633
+  },
+  "20": {
+   "share_changed_1a": 0.6339353509057382,
+   "jaccard_1a": 0.22471198585828556,
+   "share_changed_1b": 0.5489928486293206
+  },
+  "40": {
+   "share_changed_1a": 0.6783056730664931,
+   "jaccard_1a": 0.19233133279706116,
+   "share_changed_1b": 0.5889094159713946
+  }
+ },
+ "chosen_moves_per_unit": 20,
+ "gate_1a_pass": true,
+ "gate_1b_pass": true,
+ "acceptance_rate_at_20": 0.08086122047244095,
+ "share_units_never_moved_at_20": 0.2389226914817466,
+ "mean_stub_novelty_at_20": 0.5551193545677261,
+ "half_class_sizes_initial": {
+  "n_classes": 39657,
+  "singletons": 27514,
+  "median": 1
+ },
+ "rewire_seconds_per_draw_to_20": {
+  "median": 2.303794026374817,
+  "max": 3.232611894607544
+ },
+ "note": "no maxRAF computed on any rewired network; no food statistic computed",
+ "G1_pass": true
+}

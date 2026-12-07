@@ -1,0 +1,69 @@
+{
+ "obs": 1357,
+ "verdict": "not distinguishable (inside B, but G2 power failed: both directions)",
+ "placement": {
+  "B": "inside",
+  "B0": "inside",
+  "N1s": "below",
+  "C": "inside"
+ },
+ "summary": {
+  "B": {
+   "n": 999,
+   "median": 1427.0,
+   "p2.5": 1314.95,
+   "p97.5": 1551.05,
+   "min": 1246,
+   "max": 1636,
+   "zero_draws": 0,
+   "p_ge_obs": 0.903,
+   "p_le_obs": 0.101
+  },
+  "B0": {
+   "n": 199,
+   "median": 1394.0,
+   "p2.5": 1289.55,
+   "p97.5": 1523.05,
+   "min": 1199,
+   "max": 1570,
+   "zero_draws": 0,
+   "p_ge_obs": 0.735,
+   "p_le_obs": 0.275
+  },
+  "N1s": {
+   "n": 199,
+   "median": 2535.0,
+   "p2.5": 2453.95,
+   "p97.5": 2603.1,
+   "min": 2408,
+   "max": 2627,
+   "zero_draws": 0,
+   "p_ge_obs": 1.0,
+   "p_le_obs": 0.005
+  },
+  "C": {
+   "n": 199,
+   "median": 1425.0,
+   "p2.5": 1285.95,
+   "p97.5": 1580.3999999999999,
+   "min": 1267,
+   "max": 1617,
+   "zero_draws": 0,
+   "p_ge_obs": 0.82,
+   "p_le_obs": 0.185
+  }
+ },
+ "distance_to_nearer_B_bound": 42.049999999999955,
+ "R4_recheck": {
+  "share_changed_1a": 0.6326553856166611,
+  "jaccard_1a": 0.22569231768687828,
+  "share_changed_1b": 0.5482359952324195,
+  "pass": true
+ },
+ "frozen_share": 0.07468123861566489,
+ "G2": {
+  "fp_pass": true,
+  "power_high": false,
+  "power_low": false
+ }
+}
