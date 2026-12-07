@@ -553,3 +553,19 @@ U5 and U7 were quoted from abstracts only. Before either is sealed, a legal full
   7. U5.
   8. Pathway-map bump with #15 and #13.
   - U9 and U6 are gate only. U7, U8 and the QT45 line stay closed.
+
+### 2026-12-08: K6 done: "not invariant" (confirmatory)
+- **Verdict.** On 789 common families, our 65-genome run of Moody et al.'s method gives S = ΣPP_65/ΣPP_700 = 1.83 (95% CI 1.68-2.02): **not invariant**. G1 passed (Spearman 0.834, ΣPP ratio 0.889), so the result is confirmatory. G2 failed on enrichment, since 2 of 6 large families crash ALEobserve with an arm64 tgamma overflow, but neither is a common family, so the PP-0 and PP-1 fallbacks give the same S. Full write-up: `experiments/luca_calib/K6_RESULTS.md`.
+- **Not filter-sensitive.** F1 gives 1.93, F2 2.16, F3 1.74. Every filter falls in the same region.
+- **Checks before reading (OPS-6) all passed.** One readout parse bug was fixed before any output. Two large families (1026, 1188) have degenerate ALE fits with a flat origination likelihood. They are kept in the readout; dropping them moves S by 0.005.
+- **Reported without a rule.** The fitted root prior multiplies the 65-genome ΣPP by 16 (20.4 flat, 330.9 fitted). The prior fit is the leading candidate for where the sampling sensitivity enters. Testing that is K7's job, together with deciding which count is calibrated.
+- **Still owed under v8.** The secondary jackknife J (3 half-taxa draws, each a full pipeline run on about 33 tips), the Bayes-factor share, and the v7 control means. J runs on the laptop after T19b's gates.
+- **Ranked list (unblocked).**
+  1. T19b gates.
+  2. K7 (now the decisive follow-up to K6; needs the `workflow` scope or AWS within the cap).
+  3. K6 jackknife J.
+  4. U2.
+  5. U3.
+  6. U4.
+  7. U5.
+  8. Pathway-map bump.
