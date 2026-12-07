@@ -1,0 +1,92 @@
+"""One-off: paper watch 2026-12-07. Adds the papers kept from .local/paperwatch/2026-12-07/origins.md (hub repo).
+Only papers actually opened are added. Numbers are quoted from what was opened."""
+import json, pathlib
+P = pathlib.Path(__file__).with_name("library.json")
+d = json.loads(P.read_text()); by = {e["id"]: e for e in d["papers"]}
+TODAY = "2026-12-07"
+
+def entry(**k):
+    base = {"kind": "Paper", "in_news": False, "verified": True, "changes_plan": "", "imported": False,
+            "added": TODAY, "touches": [], "url": "https://doi.org/" + k["doi"]}
+    base.update(k); return base
+
+new = [
+ entry(id="hirakawa-2026-bennu-abiotic-phosphoesters", relevance="core", topic="From space", in_news=True,
+  title="Evidence of abiotic phosphorylation in samples from asteroid Bennu",
+  authors="Hirakawa Y, Takano Y, Koga T, Furukawa Y, Oba Y, Naraoka H, Glavin DP, Dworkin JP, Ohkouchi N, Connolly H, Lauretta D",
+  year=2026, venue="Nature", doi="10.1038/s41586-026-11329-2", date="2026-12-02", read_depth="full",
+  question="Do the returned Bennu samples contain phosphoesters (C–O–P bonds, as in nucleotides and phospholipids) made without life?",
+  tried="Phosphate-rich brines with organics on Bennu's parent body evaporated, and the drying drove phosphate and alcohols to join into phosphoesters.",
+  method_data="About 20 mg each of an aggregate sample (OREX-800107-106) and a phosphate-rich 'mottled' particle (OREX-800023-100); sequential water and hot-water (80 °C, 20 h) extraction; ion chromatography with high-resolution MS, confirmed by LC-HRMS and, for ethyl phosphate, fragment spectra. Baked SiO2 procedural blank; Murchison (CM) and Orgueil (CI) processed the same way; artefact checks with methanol + phosphate and with CD3OD added to an Orgueil extraction; lab dehydration experiments making methyl phosphate from inorganic phosphate and methanol.",
+  key_results="Methyl and ethyl phosphate at about 30-200 pmol/g. Mottled sample: about 200 pmol/g methyl phosphate and 100 pmol/g ethyl phosphate; aggregate: about 100 and 30 pmol/g. Alkyl phosphonates below 300 pmol/g. The blank showed none, and no methyl or deuterated methyl phosphate formed during extraction. Murchison: alkyl phosphates about 10 pmol/g, phosphonates above 1,000 pmol/g. Orgueil, which has a similar alteration history but has sat on Earth, showed none. In the lab, adding pyrophosphate or urea raised methyl phosphate yields.",
+  limits="Only the simplest phosphoesters (one- and two-carbon), at picomoles per gram, far from nucleotides. Two small samples. The methyl phosphate fragment spectrum was below the detection limit, so it rests on retention time and exact mass. The drying mechanism is the authors' most plausible reading, not a direct observation.",
+  ideas_for_us="The phosphorylation step in our pathway map (#4/#5) can now cite a natural, abiotic C–O–P formation by drying of phosphate-rich brine, not only lab chemistry. It supports 'evaporation drives phosphorylation' as a scored condition. The pmol/g amounts set a delivery ceiling: too small to feed a pond directly, so the point is the mechanism, not the supply.",
+  touches=["#4", "#5", "#11", "#19"],
+  source_opened="full text (nature.com, CC BY 4.0)"),
+ entry(id="mcinerney-martin-2026-pangenome-filtering-asgard", relevance="core", topic="LUCA and the tree of life", in_news=True,
+  title="Pangenome filtering and Asgard contributions to eukaryotes",
+  authors="McInerney JO, Martin WF", year=2026, venue="Nature 660, E1-E7 (Matters Arising)", doi="10.1038/s41586-026-11261-5", date="2026-12-02",
+  read_depth="abstract", kind="Paper",
+  question="Does Tobiasson et al.'s conclusion that Asgard archaea contributed most of the LECA's genes survive reanalysis of their own data?",
+  tried="The result comes from data handling done before the analysis: a 'soft-core pangenome' filter that removes patchily distributed bacterial families, and averaging support across tests whatever clades competed.",
+  method_data="Reanalysis of Tobiasson et al.'s deposited data, with and without the soft-core filter.",
+  key_results="Removing the filter reversed the published result. The Asgard contribution is concentrated in the informational core; the bacterial contribution is under-represented, not absent. In their reply (Nature 660, E8-E9, doi:10.1038/s41586-026-11260-6), Tobiasson, Luo, Wolf and Koonin open by naming the two factors McInerney and Martin raise (the soft-core filter, and how the expected likelihood weight was computed for Asgard-only clusters); the rest of the reply is paywalled.",
+  limits="(abstract only) Read from the open summary paragraphs of the comment and the reply; the full texts are paywalled. How far the reply concedes is not known from what we read.",
+  ideas_for_us="The same failure as our #32 K1 finding: a choice made before the main analysis (there a fitted root weight carrying 97% of Moody's LUCA size, here an occupancy filter) decides the headline about ancestral gene content. For #32, report results with and without any presence/occupancy filter applied to gene families, and treat a conclusion that flips with the filter as unsupported.",
+  touches=["#32"],
+  source_opened="nature.com summary paragraphs of the comment and of the reply"),
+ entry(id="tobiasson-2026-asgard-dominant-eukaryogenesis", relevance="useful", topic="LUCA and the tree of life",
+  title="Dominant contribution of Asgard archaea to eukaryogenesis",
+  authors="Tobiasson V, Luo J, Wolf YI, Koonin EV", year=2026, venue="Nature 650, 141-149", doi="10.1038/s41586-025-09960-6", date="2026-01-14",
+  read_depth="abstract",
+  question="Where did the LECA's core genes come from: Asgard archaea, Alphaproteobacteria or other bacteria?",
+  tried="Evolutionary hypothesis testing with constrained phylogenetic trees for core eukaryotic genes traced to the LECA.",
+  method_data="Constrained-tree tests (expected likelihood weights) over eukaryotic-prokaryotic orthologous clusters, after soft-core pangenome filtering.",
+  key_results="Asgard archaea dominate the origin of most conserved eukaryotic systems; Alphaproteobacteria contribute mainly energy transformation and Fe-S cluster biogenesis; other bacterial ancestry is scattered.",
+  limits="(abstract only) Disputed: McInerney and Martin 2026 report the result reverses without the soft-core filter, and the authors have replied (doi:10.1038/s41586-026-11260-6); the reply's argument is paywalled.",
+  ideas_for_us="Read together with mcinerney-martin-2026-pangenome-filtering-asgard: a worked example of a filter deciding an ancestral-content claim (bears on #32).",
+  touches=["#32"],
+  source_opened="abstract (nature.com)"),
+ entry(id="li-2026-microdroplets-arc-plasma", relevance="context", topic="Building blocks",
+  title="Shared chemistry and complementarity between water microdroplets and arc plasmas in prebiotic chemistry on early Earth",
+  authors="Li S, Xie S, Zhang M, Yuan F, Leng Y, Li Y, Gao Y", year=2026, venue="Chemical Science", doi="10.1039/d6sc07730g", date="2026-12-01",
+  read_depth="abstract",
+  question="Do water microdroplets and lightning arc plasmas do similar prebiotic chemistry?",
+  tried="Both share reactive ions and redox reactivity, so lightning in marine storms could feed energy and reactive species to charged droplet surfaces.",
+  method_data="Not stated in the record we opened.",
+  key_results="Not stated in the record we opened beyond the claim above.",
+  limits="(abstract only) Only a two-sentence summary (Crossref) was readable; the RSC page returned 403 and Europe PMC timed out. Kept as context until the full text can be read.",
+  ideas_for_us="None yet. If the full text gives yields, microdroplet chemistry could be scored as a condition in the pathway map (#4/#5).",
+  touches=["#4", "#5"],
+  source_opened="Crossref abstract record"),
+ entry(id="alonso-pintado-2026-peptide-immunodetection", relevance="context", topic="Telling life apart",
+  title="Immunodetection of short peptides with stereochemical selectivity at the Prebiotic-Biotic transition: implications for extraterrestrial biomarker exploration",
+  authors="Alonso-Pintado E, Moreno-Paz M, Mustieles-del-Ser P, Blanco C, García-Villadangos M, Lominchar M, Rayo-Pizarroso P, Martín-Redondo M, Ruiz-Bermejo M, Parro V",
+  year=2026, venue="Frontiers in Astronomy and Space Sciences", doi="10.3389/fspas.2026.2019748", date="2026-12-03",
+  read_depth="abstract",
+  question="Can antibodies detect short peptides, and tell D- from L-forms, in complex samples for life detection?",
+  tried="Chirality and complexity, read by stereoselective antibodies, as stronger evidence than molecule identity alone.",
+  method_data="Antibodies against glycine oligomers, L/D-aspartic acid peptides, D/L-DGDGD pentapeptides and L/D-proline homo-oligomers; inhibitory immunoassays on spiked kerogen-rich matrices and on wet-dry cycle synthesis products.",
+  key_results="Limits of detection down to 2.14 × 10^-7 mM (0.25 ppb) for D-Asp decapeptide and 8.47 × 10^-6 mM (2.1 ppb) for its dipeptide. Most antibodies favoured short C-terminal sequences; anti-D-D10 also bound free D-Asp at high concentration.",
+  limits="(abstract only) Detection method, not a biosignature test; the authors say it does not assign a biological origin to any motif.",
+  ideas_for_us="Context for #22 (telling life apart): a chirality-aware assay to set beside assembly index if a sealed biotic-vs-abiotic comparison is ever run on peptides.",
+  touches=["#22"],
+  source_opened="abstract (Crossref)"),
+ entry(id="chen-2026-atacama-lipid-sip", relevance="context", topic="Telling life apart", kind="Preprint",
+  title="Detecting Lipid Biosynthesis in an Atacama Salar by In Situ Lipid Stable Isotope Probing",
+  authors="Chen AE, Harris CM, Nichols F, Kathir BS, Amenabar MJ, Morgan AM, Maloney AE, Doiron K, Kopf SH, Comunidad Lickan Antay de Toconao, Leavitt WD, Palucis MC",
+  year=2026, venue="bioRxiv", doi="10.64898/2026.12.01.768749", date="2026-12-01",
+  read_depth="abstract",
+  question="Can heavy-water labelling in the field tell newly made lipids from fossil ones in a Mars-analogue salt flat?",
+  tried="Deuterium uptake into bacterial lipids gives growth rates and separates active from preserved lipids.",
+  method_data="In situ lipid hydrogen stable isotope probing at Salar de Quisquiro (Atacama).",
+  key_results="Average generation times of 144 ± 6 and 693 ± 30 days at two sites; 24 days to about 3.3 years by compound.",
+  limits="(abstract only) Earth analogue for life detection; nothing on how life began.",
+  ideas_for_us="Context only.",
+  touches=[],
+  source_opened="abstract (Europe PMC preprint record PPR1382667)"),
+]
+added = [e["id"] for e in new if e["id"] not in by]
+d["papers"].extend(e for e in new if e["id"] not in by)
+d["updated"] = TODAY
+P.write_text(json.dumps(d, indent=1, ensure_ascii=False) + "\n"); print("added", len(added), added)

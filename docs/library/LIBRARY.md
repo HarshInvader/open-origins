@@ -1,17 +1,17 @@
 # Open Origins paper library
 
-Generated from `library.json` on 2026-11-28. 235 papers: 162 read in full, 73 from the abstract only; 64 imported from `docs/PAPERS.csv`.
+Generated from `library.json` on 2026-12-07. 241 papers: 163 read in full, 78 from the abstract only; 64 imported from `docs/PAPERS.csv`.
 
 Relevance: **core** bears directly on a current study; **useful** feeds a step, a table or a planned test; **context** is background. Citations marked (unverified) have not been checked against the DOI record.
 
 Ideas drawn from these papers are in [IDEAS.md](IDEAS.md). The same library, searchable, is `library.html` on the project site.
 
 ## Topics
-- [Building blocks](#building-blocks) (28)
-- [From space](#from-space) (14)
-- [LUCA and the tree of life](#luca-and-the-tree-of-life) (46)
+- [Building blocks](#building-blocks) (29)
+- [From space](#from-space) (15)
+- [LUCA and the tree of life](#luca-and-the-tree-of-life) (48)
 - [RNA world](#rna-world) (71)
-- [Telling life apart](#telling-life-apart) (23)
+- [Telling life apart](#telling-life-apart) (25)
 - [Vents and first cells](#vents-and-first-cells) (53)
 
 ## Papers that bear on a current study's plan
@@ -252,6 +252,17 @@ Miller (1953). *Science 117:528-529*. [doi:10.1126/science.117.3046.528](https:/
 - **Limits.** (abstract only) Landmark; no yields quoted. Full text not read: Closed access (OpenAlex oa=closed); no open copy.
 - **Ideas for us.** Already in the paper ledger (docs/PAPERS.csv).
 
+### Shared chemistry and complementarity between water microdroplets and arc plasmas in prebiotic chemistry on early Earth
+
+Li S, Xie S, Zhang M, Yuan F, Leng Y, Li Y, Gao Y (2026). *Chemical Science*. [doi:10.1039/d6sc07730g](https://doi.org/10.1039/d6sc07730g). `li-2026-microdroplets-arc-plasma` · context · abstract only · touches #4, #5
+
+- **Question.** Do water microdroplets and lightning arc plasmas do similar prebiotic chemistry?
+- **Tried.** Both share reactive ions and redox reactivity, so lightning in marine storms could feed energy and reactive species to charged droplet surfaces.
+- **Method and data.** Not stated in the record we opened.
+- **Key results.** Not stated in the record we opened beyond the claim above.
+- **Limits.** (abstract only) Only a two-sentence summary (Crossref) was readable; the RSC page returned 403 and Europe PMC timed out. Kept as context until the full text can be read.
+- **Ideas for us.** None yet. If the full text gives yields, microdroplet chemistry could be scored as a condition in the pathway map (#4/#5).
+
 ### A photocleavable N-protecting group emerges from dark cyanosulfidic chemistry
 
 Liu Z, Xu J, Sutherland JD (2026). *Chemical Communications*. [doi:10.1039/d6cc04901j](https://doi.org/10.1039/d6cc04901j). `liu-2026-thioformyl-protecting-group` · context · abstract only · touches #4
@@ -319,6 +330,17 @@ Vincent L, Berg M, Krismer M, Saghafi ST, Cosby J, Sankari T, Vetsigian K, Cleav
 - **Ideas for us.** Scouted 2026-11-25 (docs/NEW_STUDIES_2026-11-25.md): looked at and not proposed; there is no sharp claim to test.
 
 ## From space
+
+### Evidence of abiotic phosphorylation in samples from asteroid Bennu
+
+Hirakawa Y, Takano Y, Koga T, Furukawa Y, Oba Y, Naraoka H, Glavin DP, Dworkin JP, Ohkouchi N, Connolly H, Lauretta D (2026). *Nature*. [doi:10.1038/s41586-026-11329-2](https://doi.org/10.1038/s41586-026-11329-2). `hirakawa-2026-bennu-abiotic-phosphoesters` · core · full text · in news · touches #4, #5, #11, #19
+
+- **Question.** Do the returned Bennu samples contain phosphoesters (C–O–P bonds, as in nucleotides and phospholipids) made without life?
+- **Tried.** Phosphate-rich brines with organics on Bennu's parent body evaporated, and the drying drove phosphate and alcohols to join into phosphoesters.
+- **Method and data.** About 20 mg each of an aggregate sample (OREX-800107-106) and a phosphate-rich 'mottled' particle (OREX-800023-100); sequential water and hot-water (80 °C, 20 h) extraction; ion chromatography with high-resolution MS, confirmed by LC-HRMS and, for ethyl phosphate, fragment spectra. Baked SiO2 procedural blank; Murchison (CM) and Orgueil (CI) processed the same way; artefact checks with methanol + phosphate and with CD3OD added to an Orgueil extraction; lab dehydration experiments making methyl phosphate from inorganic phosphate and methanol.
+- **Key results.** Methyl and ethyl phosphate at about 30-200 pmol/g. Mottled sample: about 200 pmol/g methyl phosphate and 100 pmol/g ethyl phosphate; aggregate: about 100 and 30 pmol/g. Alkyl phosphonates below 300 pmol/g. The blank showed none, and no methyl or deuterated methyl phosphate formed during extraction. Murchison: alkyl phosphates about 10 pmol/g, phosphonates above 1,000 pmol/g. Orgueil, which has a similar alteration history but has sat on Earth, showed none. In the lab, adding pyrophosphate or urea raised methyl phosphate yields.
+- **Limits.** Only the simplest phosphoesters (one- and two-carbon), at picomoles per gram, far from nucleotides. Two small samples. The methyl phosphate fragment spectrum was below the detection limit, so it rests on retention time and exact mass. The drying mechanism is the authors' most plausible reading, not a direct observation.
+- **Ideas for us.** The phosphorylation step in our pathway map (#4/#5) can now cite a natural, abiotic C–O–P formation by drying of phosphate-rich brine, not only lab chemistry. It supports 'evaporation drives phosphorylation' as a scored condition. The pmol/g amounts set a delivery ceiling: too small to feed a pond directly, so the point is the mechanism, not the supply.
 
 ### Cometary impacts an unlikely pathway towards the origins of life on Earth
 
@@ -501,6 +523,17 @@ Huang WC, Dombrowski N, Mahendrarajah TA, Wahl N, Stamatakis A, Szöllősi GJ, W
 - **Ideas for us.** 1) A second real-data target for #32: the per-family LACA PPs (Supplementary Data 25 and 26) and the AleRax reconciliation outputs on Zenodo (https://zenodo.org/records/18701544) come from the same toolchain we simulate. A calibration learned at LUCA depth could be re-fit at archaeal-root depth and applied to their 7,059 PPs, giving a calibrated LACA count to compare with 800-1,709. 2) Add clade-varying loss rates to the Zombi truth model (e.g. a reduced-genome clade with loss about 1.6x the background, matching 0.40-0.45 vs 0.26-0.27) and test whether a global-rate AleRax fit, as Moody et al. used, biases root PP. 3) Their origination-rate-at-root option is a model choice that directly moves root PP; include it as a factor in the calibration grid. T9 (sealed, 2026-11-24, experiments/t9_dpann_completeness/T9_RESULTS.md): is DPANN's higher loss rate an artefact of incomplete genomes? On internal branches with at least 3 genomes, where one incomplete genome cannot create a loss, the DPANN loss fraction is 1.37 times the other archaea's (1.146 to 1.63); support needed a lower bound above 1.15, so the sealed verdict is inconclusive by a hair. Tip losses do rise with incompleteness, and the DPANN tip excess is explained by it; the deep-branch excess is not.
 - **Changes a current plan.** Does not pre-empt #32: no simulation calibration of deep-node PPs is reported, and LACA content is a raw PP threshold count. The sealed v3 amendment varies rates per family (lognormal, sigma 0.5) but keeps them equal across lineages. Huang et al. show that lineage-specific loss (DPANN 0.40-0.45 vs 0.26-0.27 elsewhere) changes deep-node inference, so a sensitivity arm with clade-varying loss in the Zombi truth model is worth a new sealed amendment. Their LACA per-family PPs (Zenodo 18701544) are a second application target.
 
+### Pangenome filtering and Asgard contributions to eukaryotes
+
+McInerney JO, Martin WF (2026). *Nature 660, E1-E7 (Matters Arising)*. [doi:10.1038/s41586-026-11261-5](https://doi.org/10.1038/s41586-026-11261-5). `mcinerney-martin-2026-pangenome-filtering-asgard` · core · abstract only · in news · touches #32
+
+- **Question.** Does Tobiasson et al.'s conclusion that Asgard archaea contributed most of the LECA's genes survive reanalysis of their own data?
+- **Tried.** The result comes from data handling done before the analysis: a 'soft-core pangenome' filter that removes patchily distributed bacterial families, and averaging support across tests whatever clades competed.
+- **Method and data.** Reanalysis of Tobiasson et al.'s deposited data, with and without the soft-core filter.
+- **Key results.** Removing the filter reversed the published result. The Asgard contribution is concentrated in the informational core; the bacterial contribution is under-represented, not absent. In their reply (Nature 660, E8-E9, doi:10.1038/s41586-026-11260-6), Tobiasson, Luo, Wolf and Koonin open by naming the two factors McInerney and Martin raise (the soft-core filter, and how the expected likelihood weight was computed for Asgard-only clusters); the rest of the reply is paywalled.
+- **Limits.** (abstract only) Read from the open summary paragraphs of the comment and the reply; the full texts are paywalled. How far the reply concedes is not known from what we read.
+- **Ideas for us.** The same failure as our #32 K1 finding: a choice made before the main analysis (there a fitted root weight carrying 97% of Moody's LUCA size, here an occupancy filter) decides the headline about ancestral gene content. For #32, report results with and without any presence/occupancy filter applied to gene families, and treat a conclusion that flips with the filter as unsupported.
+
 ### Improved ancestral genome reconstruction using a learned gene-content grammar
 
 Szöllősi GJ, Spang A, Boussau B, Williams TA (2026). *bioRxiv*. [doi:10.64898/2026.09.03.749268](https://doi.org/10.64898/2026.09.03.749268). `szollosi-2026-gene-content-grammar` · core · full text · touches #32
@@ -608,6 +641,17 @@ Selcuk B, Andrianova EP, Beeby M, Kearns DB, Erhardt M, Zhulin IB (2026). *bioRx
 - **Key results.** Europe PMC copy: 52 ancestral flagellar proteins (28 more than the earlier 24); 40 genes strongly co-present; most flagellated genomes keep 41-44 ancestral proteins; no extant genome has all 52; core export and motor genes absent from only about 2-5% of genomes. Latest bioRxiv abstract (v2): 49 groups with high-confidence support across three phylogenetic reconstructions plus 1 likely, 50 in total. Several homologs (FliF, FliH, FlrC, MotB) were missed until searches were rerun with alternative queries.
 - **Limits.** Ancestral presence is judged from distribution on a consensus tree, not a probabilistic model, so transfer between superclades could inflate the count. Numbers differ between versions (52 vs 50). The v2 methods were not read.
 - **Ideas for us.** Evidence on the false-negative side for #32 that sits upstream of reconciliation: divergent homologs are missed or split into separate families, so a family can look younger than it is. Add a homology-detection failure step (splitting a family into lineage-specific clusters at high divergence) to the simulated pipeline and measure how much it lowers root PP. flagelladb.org gives per-genome presence data for a check against Moody's flagellar families.
+
+### Dominant contribution of Asgard archaea to eukaryogenesis
+
+Tobiasson V, Luo J, Wolf YI, Koonin EV (2026). *Nature 650, 141-149*. [doi:10.1038/s41586-025-09960-6](https://doi.org/10.1038/s41586-025-09960-6). `tobiasson-2026-asgard-dominant-eukaryogenesis` · useful · abstract only · touches #32
+
+- **Question.** Where did the LECA's core genes come from: Asgard archaea, Alphaproteobacteria or other bacteria?
+- **Tried.** Evolutionary hypothesis testing with constrained phylogenetic trees for core eukaryotic genes traced to the LECA.
+- **Method and data.** Constrained-tree tests (expected likelihood weights) over eukaryotic-prokaryotic orthologous clusters, after soft-core pangenome filtering.
+- **Key results.** Asgard archaea dominate the origin of most conserved eukaryotic systems; Alphaproteobacteria contribute mainly energy transformation and Fe-S cluster biogenesis; other bacterial ancestry is scattered.
+- **Limits.** (abstract only) Disputed: McInerney and Martin 2026 report the result reverses without the soft-core filter, and the authors have replied (doi:10.1038/s41586-026-11260-6); the reply's argument is paywalled.
+- **Ideas for us.** Read together with mcinerney-martin-2026-pangenome-filtering-asgard: a worked example of a filter deciding an ancestral-content claim (bears on #32).
 
 ### Tryptophan became part of the universal genetic code post-LUCA
 
@@ -1894,6 +1938,17 @@ Marshall, Mathis, Carrick, Keenan et al. (Cronin) (2021). *Nature Communications
 - **Limits.** Real; data source for task #7. Full text: Only living samples gave MA above ~15 (threshold set from a small sample set measured by Orbitrap MS/MS); some biological samples (bay sediment, whisky) fell below it, and high MA marks living or technological processes, not life alone.
 - **Ideas for us.** Already in the paper ledger (docs/PAPERS.csv); cited in fable_plan s4 (memory).
 
+### Immunodetection of short peptides with stereochemical selectivity at the Prebiotic-Biotic transition: implications for extraterrestrial biomarker exploration
+
+Alonso-Pintado E, Moreno-Paz M, Mustieles-del-Ser P, Blanco C, García-Villadangos M, Lominchar M, Rayo-Pizarroso P, Martín-Redondo M, Ruiz-Bermejo M, Parro V (2026). *Frontiers in Astronomy and Space Sciences*. [doi:10.3389/fspas.2026.2019748](https://doi.org/10.3389/fspas.2026.2019748). `alonso-pintado-2026-peptide-immunodetection` · context · abstract only · touches #22
+
+- **Question.** Can antibodies detect short peptides, and tell D- from L-forms, in complex samples for life detection?
+- **Tried.** Chirality and complexity, read by stereoselective antibodies, as stronger evidence than molecule identity alone.
+- **Method and data.** Antibodies against glycine oligomers, L/D-aspartic acid peptides, D/L-DGDGD pentapeptides and L/D-proline homo-oligomers; inhibitory immunoassays on spiked kerogen-rich matrices and on wet-dry cycle synthesis products.
+- **Key results.** Limits of detection down to 2.14 × 10^-7 mM (0.25 ppb) for D-Asp decapeptide and 8.47 × 10^-6 mM (2.1 ppb) for its dipeptide. Most antibodies favoured short C-terminal sequences; anti-D-D10 also bound free D-Asp at high concentration.
+- **Limits.** (abstract only) Detection method, not a biosignature test; the authors say it does not assign a biological origin to any motif.
+- **Ideas for us.** Context for #22 (telling life apart): a chirality-aware assay to set beside assembly index if a sealed biotic-vs-abiotic comparison is ever run on peptides.
+
 ### Emergence of biosignatures on Earth and implications for life detection
 
 Barge LM, Eigenbrode JL, Fournier G, Theiling B (2026). *Proceedings of the National Academy of Sciences*. [doi:10.1073/pnas.2520594123](https://doi.org/10.1073/pnas.2520594123). `barge-2026-emergence-of-biosignatures` · context · full text · touches #22
@@ -1904,6 +1959,17 @@ Barge LM, Eigenbrode JL, Fournier G, Theiling B (2026). *Proceedings of the Nati
 - **Key results.** Universal biosignatures alone are ambiguous across the prebiotic-to-biotic range; specific biosignatures have the best chance of confirming life; peak biosignature diversity is hypothesized to coincide with peak habitability; the authors propose recasting mission goals from 'searching for life' to 'understanding the state of OCE'. No quantitative results.
 - **Limits.** Conceptual; no data or test.
 - **Ideas for us.** Context for #22: under this view a high-assembly molecule would be a 'universal' signal and therefore ambiguous on its own.
+
+### Detecting Lipid Biosynthesis in an Atacama Salar by In Situ Lipid Stable Isotope Probing
+
+Chen AE, Harris CM, Nichols F, Kathir BS, Amenabar MJ, Morgan AM, Maloney AE, Doiron K, Kopf SH, Comunidad Lickan Antay de Toconao, Leavitt WD, Palucis MC (2026). *bioRxiv*. [doi:10.64898/2026.12.01.768749](https://doi.org/10.64898/2026.12.01.768749). `chen-2026-atacama-lipid-sip` · context · abstract only
+
+- **Question.** Can heavy-water labelling in the field tell newly made lipids from fossil ones in a Mars-analogue salt flat?
+- **Tried.** Deuterium uptake into bacterial lipids gives growth rates and separates active from preserved lipids.
+- **Method and data.** In situ lipid hydrogen stable isotope probing at Salar de Quisquiro (Atacama).
+- **Key results.** Average generation times of 144 ± 6 and 693 ± 30 days at two sites; 24 days to about 3.3 years by compound.
+- **Limits.** (abstract only) Earth analogue for life detection; nothing on how life began.
+- **Ideas for us.** Context only.
 
 ### Assembly Theory, Evolution and Artificial Life
 

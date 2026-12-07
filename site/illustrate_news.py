@@ -630,7 +630,51 @@ def vent_copper(seed):
     return im
 
 
+def bennu_crust(seed):
+    """A dark asteroid fragment with a pale dried-salt crust in its hollow; a few linked bead pairs sit in the crust."""
+    im, d, rng = base(seed, water=0.0, rock=0.8, color=PAPER)
+    d.rectangle((0, 0, W, int(H * 0.8)), fill=(222, 216, 204))
+    rock = [(520, 940), (480, 760), (560, 560), (760, 450), (1040, 440), (1260, 540), (1340, 720), (1300, 940)]
+    d.polygon(rock, fill=(96, 88, 78), outline=INK, width=6)
+    for _ in range(40):  # speckle on the fragment
+        x, y = rng.randint(560, 1260), rng.randint(520, 920)
+        circ(d, x, y, rng.randint(4, 9), fill=(70, 64, 56), outline=(70, 64, 56), width=1)
+    d.ellipse((700, 560, 1120, 760), fill=SURF, outline=INK, width=5)  # dried salt crust in the hollow
+    for k in range(5):
+        d.line([(740 + k * 80, 600), (770 + k * 80, 720)], fill=LINE, width=3)
+    for x, y in [(800, 640), (940, 690), (1030, 620)]:  # phosphoesters: linked pairs in the crust
+        d.line([(x - 24, y), (x + 24, y)], fill=INK, width=5)
+        circ(d, x - 24, y, 14, fill=TEAL, outline=INK, width=4)
+        circ(d, x + 24, y, 14, fill=RUST, outline=INK, width=4)
+    accent(d, [(1150, 520), (1210, 470), (1290, 460)])
+    return im
+
+
+def asgard_sieve(seed):
+    """Two small trees feed a sieve: plain beads pass, rust beads (patchy bacterial families) are caught."""
+    im, d, rng = base(seed, water=0.0, rock=0.82, color=PAPER)
+    for x0 in (360, 620):  # two branching trees at the left
+        d.line([(x0, 900), (x0, 560)], fill=INK, width=8)
+        for side in (-1, 1):
+            d.line([(x0, 680), (x0 + side * 90, 560)], fill=INK, width=6)
+            d.line([(x0, 600), (x0 + side * 60, 500)], fill=INK, width=5)
+    d.line([(900, 360), (1500, 360)], fill=INK, width=8)  # the sieve
+    for i in range(13):
+        x = 920 + i * 45
+        d.line([(x, 360), (x, 400)], fill=MUTED, width=4)
+    d.line([(900, 360), (880, 250)], fill=INK, width=8)  # tray walls
+    d.line([(1500, 360), (1520, 250)], fill=INK, width=8)
+    for _ in range(8):  # caught: rust beads piled in the sieve
+        circ(d, rng.randint(980, 1420), rng.randint(300, 345), 18, fill=RUST, outline=INK, width=4)
+    for _ in range(10):  # passed: plain beads below
+        circ(d, rng.randint(960, 1440), rng.randint(520, 860), 18, fill=SURF, outline=INK, width=4)
+    accent(d, [(720, 520), (820, 420), (890, 380)])  # from the trees into the sieve
+    return im
+
+
 DRAW = {
+    "bennu-holds-abiotic-phosphoesters": bennu_crust,
+    "asgard-gene-share-hinges-on-a-filter": asgard_sieve,
     "vent-copper-makes-cyanide": vent_copper,
     "early-mistakes-stall-rna-copies": stalled_copies,
     "vent-walls-pass-electrons-not-ions": vent_wall,

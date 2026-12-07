@@ -135,3 +135,21 @@ Ranked by how much each one would tell us per unit of work, and by whether it be
 - **What's untested.** The gap between nM output and the mM concentrations most cyanosulfidic steps use, and whether a concentrating step (drying, freezing, ferrocyanide salts) can close it at the vent.
 - **Open data.** The paper's tables and SI. No new deposit is needed.
 - **Current study.** The pathway map (#4/#5). It would need a new hashed rule version, not an edit to an existing one.
+
+## Added 2026-12-07 (paper watch)
+
+### 14. A filter-sensitivity check on every ancestral-content number (bears on #32)
+
+- **Sources.** McInerney and Martin 2026, Nature Matters Arising, doi:10.1038/s41586-026-11261-5, with the reply by Tobiasson et al., doi:10.1038/s41586-026-11260-6 (summary paragraphs only, paywalled). Tobiasson et al. 2026, Nature, doi:10.1038/s41586-025-09960-6 (abstract).
+- **The idea.** A soft-core pangenome filter removed patchy bacterial families and reversed the Asgard-dominance result. #32 already found the same shape of problem: one fitted root weight carries 97% of Moody's LUCA size (K1). Report the #32 calibration, and any real-data LUCA size, under each gene-family presence or occupancy filter, and call a conclusion unsupported if it changes sign or ranks.
+- **What's untested.** How Moody et al.'s family inclusion rules shift Σ root PP, and whether our simulated truth recovers that shift.
+- **Open data.** Moody et al.'s deposited PPs (already used in K1); Tobiasson et al.'s Zenodo deposit (named in the reply, not yet opened by us).
+- **Current study.** #32. It is a reporting check that needs a sealed amendment if it touches the endpoint; otherwise it is a sensitivity table.
+
+### 15. Drying as the scored route to phosphoesters (bears on #4/#5)
+
+- **Source.** Hirakawa et al. 2026, Nature, doi:10.1038/s41586-026-11329-2 (full text). Methyl and ethyl phosphate at 30-200 pmol/g in Bennu, most in the phosphate-rich mottled particle; lab drying of phosphate with methanol makes methyl phosphate, more with pyrophosphate or urea.
+- **The idea.** Make "evaporation of phosphate-rich brine" an explicit condition of the phosphorylation step in the pathway map, now with one natural example, and test whether routes that already need wet-dry cycles gain this step at no extra cost.
+- **What's untested.** Whether the step closes for nucleosides, not only one- and two-carbon alcohols.
+- **Open data.** Paper tables. No new deposit is needed.
+- **Current study.** The pathway map (#4/#5). A new hashed rule version would be needed.
