@@ -113,9 +113,11 @@ def load_subsample():
     with open(SUBS) as fh:
         for row in csv.DictReader(fh):
             try:
-                acc[row["KO"]].append((float(row["test1"]), float(row["test2_PP"])))
+                val = (float(row["test1"]), float(row["test2_PP"]))
             except (ValueError, KeyError):
                 continue
+            # OPS-6 fix: parse before touching acc, so an unparseable row does not leave an empty KO entry
+            acc[row["KO"]].append(val)
     dups = sum(1 for v in acc.values() if len(v) > 1)
     out = {}
     for ko, vals in acc.items():
