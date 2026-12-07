@@ -15,7 +15,9 @@ Code: `experiments/raf_null/scripts/t19b_core.py` and `t19b_gate1.py`. The ident
 through the T19b parser). Counting with this parser gives 5,588 movable units, not the figure implied above:
 45 Pooling rows, 140 unbalanced as deposited (T19 counted 143 because it also scored 3 reactions that are Pooling rows or have a
 molecule on both sides), 140 with a molecule on both sides (not movable, as in T17), and 126 with no
-definite-formula stub (no half exists). B0 has 4,254 units. These are definitional corrections fixed before any
+definite-formula stub (no half exists). B0 has 4,254 units. The invariant "directed reactant and product
+counts" is checked as: per molecule, its reactant and product counts in one-way reactions, and its total count in
+reversible reactions (whose stubs have no fixed direction, which is what the -d flip relies on). These are definitional corrections fixed before any
 mixing number was computed; no rule changes.
 
 ## Why this exists, and what it can and cannot change

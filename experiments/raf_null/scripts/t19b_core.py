@@ -182,13 +182,16 @@ def canon(stubs, rev):
 class Rewirer:
     """T17's lazy-index half swap (t17_analysis.Rewirer), adapted as described in the module docstring."""
 
-    def __init__(self, sn, restrict_verified=False, no_food_halves=False):
+    def __init__(self, sn, restrict_verified=False, no_food_halves=False, start=None):
+        """start: optional full stub list (e.g. a draw of B) to rewire from; movability is always judged on
+        the real network, so the same units move in nested nulls (G2)."""
         self.sn = sn
         self.mov, self.why = sn.movable(restrict_verified)
-        self.st = {u: list(sn.st0[u]) for u in self.mov}
+        base = start if start is not None else sn.st0
+        self.st = {u: list(base[u]) for u in self.mov}
         self.food = set(sn.food)
         self.no_food = no_food_halves
-        self.eq = Counter(canon(sn.st0[i], sn.rev[i]) for i in range(len(sn.st0)))
+        self.eq = Counter(canon(base[i], sn.rev[i]) for i in range(len(base)))
         self.index, self.inidx, self.halves, self.hmap, self._hc = {}, set(), {}, {}, {}
         for u in self.mov:
             self._add(u)
@@ -301,6 +304,12 @@ class Rewirer:
         self._add(v)
         return True
 
+    def run(self, rng, per_unit):
+        acc = 0
+        for _ in range(per_unit * len(self.mov)):
+            acc += self.step(rng)
+        return acc
+
     def stubs(self):
         out = [list(s) for s in self.sn.st0]
         for u in self.mov:
@@ -314,7 +323,9 @@ def invariants(sn, stubs):
         c = Counter()
         for i, st in enumerate(sts):
             for _, m, s in st:
-                c[(m, s, sn.rev[i])] += 1
+                # a reversible reaction runs both ways, so its stubs have no fixed direction: the -d flip
+                # keeps each molecule's count in reversible reactions, and its one-way reactant/product counts
+                c[(m, "rev") if sn.rev[i] else (m, s)] += 1
         return c
     net_ok = all(sn.net_formula(a) == sn.net_formula(b) for a, b in zip(sn.st0, stubs))
     pool_ok = all(sorted(sn.st0[i]) == sorted(stubs[i]) for i in sn.pool)
@@ -337,6 +348,14 @@ def identity_check(sn):
     fm[sn.fidx] = True
     size = int(cnet.max_raf(net, fm).sum())
     return size, size == OBSERVED
+
+
+def maxraf_size(sn, stubs):
+    """maxRAF size of a stub network. Only G2 and the sealed real run may call this on rewired networks."""
+    net = to_cnet(sn, stubs)
+    fm = np.zeros(net.n_mol, bool)
+    fm[sn.fidx] = True
+    return int(cnet.max_raf(net, fm).sum())
 
 
 def directed_sigs(sn, stubs, drop=frozenset()):
