@@ -47,9 +47,22 @@ Every filter lands in "not invariant". Broad, two-domain families show the large
 - **Prior root share.** The fitted O_R is 4.52 (x_root 91.8), with 798 families in the fit. The 2026-11-26 fit
   over 795 families gave 4.51.
 - **Prior multiplier.** Under a flat prior the 65-genome ΣPP is 20.4. The fitted prior multiplies it by 16.2.
-  - So most of the 65-genome count comes from the fitted root prior, not from the gene trees.
-  - This favours rival (b) in OPS-6 (the prior fit drives the gap) over a pure tree-signal effect, but nothing
-    here tests it.
+  - **Treated as a possible artefact until K7 rules on it** (coordinator, 2026-12-08). It is not a finding. Rival
+    explanations, listed before any further analysis:
+    1. **Tree-size arithmetic.** A flat origination prior gives the root 1/(number of branches): 1/129 at 65
+       tips, and about 1/1,399 at 700. So the fitted/flat multiplier grows with tree size by construction, and
+       16× may say more about the baseline than about the fit.
+    2. **No 700-genome comparator.** The 700-genome runs also use a fitted O_R, and their multiplier is not
+       computed here. If it is as large or larger, the prior is not where the 65-vs-700 gap enters.
+    3. **Weak identifiability of O_R on 800 families.** The fit is one global parameter on a sample (Δlog L
+       181.7). A flat likelihood surface would let O_R absorb noise, and the multiplier would follow it.
+    4. **Large or degenerate families.** Families 1026 and 1188 have flat origination likelihoods, so they are
+       pure prior. They move S by 0.005, but their effect on the multiplier is not separated.
+    5. **Real loss of signal.** With 65 tips, gene trees may not localise origins, so the prior dominates. This
+       is the reading the lead suggests, and it is the one K7's regime-matched simulation can test.
+  - Checks for rivals 1-2 (a flat-prior and fitted 700-genome multiplier on the same families) need the
+    700-genome uml_rec files. K1 could not get them: data.bris refused connections on 2026-11-19 and 2026-11-20.
+    A retry is cheap and is queued. Otherwise they wait for K7.
   - S_flat (0.11) compares a flat-prior 65 count with a fitted-prior 700 count, so it is not a like-for-like
     ratio.
 - **Per-family agreement.** The Spearman correlation between 65 and 700 is 0.375. The deposited comparison
@@ -76,5 +89,5 @@ Every filter lands in "not invariant". Broad, two-domain families show the large
 "Not invariant" does not say which count is wrong. Deciding that needs K7: a simulation matched to this regime
 at the 65-genome scale, still waiting on a runner. What K6 does establish: with the method and the families
 held fixed, removing 635 of 700 genomes raises the expected LUCA content by about 80%. So the count is not a
-property of LUCA alone. The 16× prior multiplier at 65 genomes suggests that the root-prior fit is where that
-sensitivity enters.
+property of LUCA alone. Where that sensitivity enters is open. The 16× prior multiplier is a lead with at least
+four rival explanations (above), not a result.
