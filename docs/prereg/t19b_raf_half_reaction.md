@@ -185,3 +185,24 @@ G1 timing alone. If the study runs past about two days of laptop time, it stops 
   classes, 27,514 of them singletons; rewiring 2.3 s per draw (median), so F3's 60 s limit is not triggered by
   rewiring alone.
 G2 runs next.
+
+## G2 result (2026-12-08): false-positive arm passed, power arm failed in both directions
+`work/t19b_g2.json`. Flags only; `work/t19b_g2_sizes.jsonl` stays unopened until the real run is done.
+- **False-positive arm: 1 of 20 bases flagged (≤ 3 needed): pass.** So B can decide.
+- **Power arm: 0 of 10 plants reached ±30% in either direction, so 0 of 10 flagged: fail, both directions.**
+  Invariants held on every plant.
+- **Bug check, no sizes printed:** a separate diagnostic (seeds 5550001-2, not G2's) confirmed that a rewired
+  network's CNet differs from the real one (4,066 reactant sets changed) and that maxRAF responds to rewiring.
+  One +30% plant reached 25% of its dose in 60 batches: about 39 of each batch's 200 attempted moves are accepted,
+  and 20 batches were kept. So the failure is the pre-registered plant budget (200 attempted moves × 60 batches)
+  being too small to move maxRAF by 30%, not a code bug.
+- **Not changed afterwards.** A larger budget would be a change made after seeing a gate fail, which is the
+  post-hoc move that cost T17 its support arm. The rule fixed above applies: an "inside" result is reported as
+  **"not distinguishable"** in both directions. "Below" and "above" still decide, since the false-positive arm
+  passed. The failure is disclosed as a weakness of the plant as specified, not as evidence that B is weak.
+
+## Seal (2026-12-08)
+**Sealed after G1 and G2, before any maxRAF of the real nulls was computed.** Real run:
+`experiments/raf_null/scripts/t19b_real.py`, which applies the decision rule above, including the R4 re-check
+and the G2 consequences. N1s is implemented as degree-exact stub swaps within side types, rejecting duplicates.
+Hashes: 55a033121a2beeb2 experiments/raf_null/scripts/t19b_real.py;52d9fd1006546194 experiments/raf_null/scripts/t19b_core.py;
