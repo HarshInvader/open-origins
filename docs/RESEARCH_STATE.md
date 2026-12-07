@@ -540,3 +540,16 @@ U5 and U7 were quoted from abstracts only. Before either is sealed, a legal full
   3. **Gate 1b**, so the null cannot pass on currency-metabolite shuffling alone: the mixing threshold must also hold after deleting food molecules and the top 1% of molecules by degree.
   - Also adopted: halves drawn only from definite-formula stubs (equal-d swaps leave each reaction's net formula unchanged even where it cannot be verified to be zero, so part of the 1,632 reactions T19 froze become movable), no protection of the food set (it is an input, not a derived structure), and the wording "atom-legal" rather than "chemically feasible".
   - **Line ends here if G1 fails:** no T19c. It runs only once K6 has released the laptop slot.
+- **Paper-watch ideas #13-15 triaged.**
+  - **#14 (filter sensitivity) taken up now,** because it is only meaningful if fixed before K6's answer exists. `k6/k6_filter_sensitivity.py` was committed blind (OPS-5b). It is reported only and never changes the sealed verdict.
+  - **#15 (drying to phosphoesters) and #13 (vent-copper cyanide)** are both new hashed-rule rows for the dormant pathway map, with no compute. #15 ranks above #13, because #13's nM output sits three to six orders below the mM most cyanosulfidic steps need and would fail closure trivially without a concentrating step. Bundle both into one rule-version bump when that line is active again.
+- **Ranked list (unblocked), 2026-12-08.**
+  1. K6 (running; readout and filter sensitivity committed blind).
+  2. T19b gates, on the laptop once K6 releases it.
+  3. K7 (needs the `workflow` scope, or AWS now that the monthly cap has reset).
+  4. U2.
+  5. U3.
+  6. U4 (power gate on simulated data before the 1.4 GB pull).
+  7. U5.
+  8. Pathway-map bump with #15 and #13.
+  - U9 and U6 are gate only. U7, U8 and the QT45 line stay closed.

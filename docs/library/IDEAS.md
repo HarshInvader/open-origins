@@ -135,6 +135,7 @@ Ranked by how much each one would tell us per unit of work, and by whether it be
 - **What's untested.** The gap between nM output and the mM concentrations most cyanosulfidic steps use, and whether a concentrating step (drying, freezing, ferrocyanide salts) can close it at the vent.
 - **Open data.** The paper's tables and SI. No new deposit is needed.
 - **Current study.** The pathway map (#4/#5). It would need a new hashed rule version, not an edit to an existing one.
+- **Triage (2026-12-08): ranked low.** The nM-to-mM gap is three to six orders of magnitude, so without a stated concentrating step the row would fail closure trivially. Worth adding only bundled with #15 into one rule-version bump, once the pathway map line is active again.
 
 ## Added 2026-12-07 (paper watch)
 
@@ -145,6 +146,7 @@ Ranked by how much each one would tell us per unit of work, and by whether it be
 - **What's untested.** How Moody et al.'s family inclusion rules shift Σ root PP, and whether our simulated truth recovers that shift.
 - **Open data.** Moody et al.'s deposited PPs (already used in K1); Tobiasson et al.'s Zenodo deposit (named in the reply, not yet opened by us).
 - **Current study.** #32. It is a reporting check that needs a sealed amendment if it touches the endpoint; otherwise it is a sensitivity table.
+- **Status (2026-12-08): taken up for K6** as a reported-only sensitivity table, `experiments/luca_calib/k6/k6_filter_sensitivity.py`, fixed and committed before K6's final reweighting ran (OPS-5b).
 
 ### 15. Drying as the scored route to phosphoesters (bears on #4/#5)
 
@@ -153,3 +155,4 @@ Ranked by how much each one would tell us per unit of work, and by whether it be
 - **What's untested.** Whether the step closes for nucleosides, not only one- and two-carbon alcohols.
 - **Open data.** Paper tables. No new deposit is needed.
 - **Current study.** The pathway map (#4/#5). A new hashed rule version would be needed.
+- **Triage (2026-12-08): ranked above #13.** It has a natural example and costs no compute, but it is paper work on a dormant line; bundle it with #13 into one rule-version bump.
