@@ -9,6 +9,15 @@ Design advice from Fable (2026-12-08), adopted with the changes recorded in `doc
 its mixing gate. If T19b also fails G1, the line stops with no T19c, and the withdrawn reading stays withdrawn
 with no replacement.
 
+## Implementation note (2026-12-08, before any gate ran)
+
+Code: `experiments/raf_null/scripts/t19b_core.py` and `t19b_gate1.py`. The identity check passes (maxRAF 1,357
+through the T19b parser). Counting with this parser gives 5,588 movable units, not the figure implied above:
+45 Pooling rows, 140 unbalanced as deposited (T19 counted 143 because it also scored 3 reactions that are Pooling rows or have a
+molecule on both sides), 140 with a molecule on both sides (not movable, as in T17), and 126 with no
+definite-formula stub (no half exists). B0 has 4,254 units. These are definitional corrections fixed before any
+mixing number was computed; no rule changes.
+
 ## Why this exists, and what it can and cannot change
 
 `experiments/raf_null/RESULTS.md` reported, from its null N1, that rewired copies give maxRAFs of 3,394-3,583
