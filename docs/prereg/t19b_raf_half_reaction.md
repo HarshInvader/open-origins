@@ -173,3 +173,15 @@ G1 timing alone. If the study runs past about two days of laptop time, it stops 
 - An "inside" outcome is also what a weak null gives. Gate 1b and the power arm are the only guards against that,
   and they are not to be softened.
 - The study tests our own withdrawn reading, not the authors' conclusion about cofactors in the food set.
+
+## G1 result (2026-12-08): passed
+20 pilot draws (seeds 919000-919019), `work/t19b_g1.json`, no maxRAF on any rewired network:
+- Mixing curve, share of directed reactions changed (1a / 1b): 1 move per unit 0.231 / 0.198; 2: 0.342 / 0.295;
+  5: 0.485 / 0.419; 10: 0.571 / 0.495; 20: 0.634 / 0.549; 40: 0.678 / 0.589.
+- Chain length by the fixed rule: 20 (gain from 20 to 40 is 0.044 ≤ 0.05).
+- **Gate 1a:** share changed 0.634 ≥ 0.30, Jaccard 0.225 < 0.80. **Gate 1b:** 0.549 ≥ 0.30 after deleting food
+  and the top 1% of molecules by degree (103 molecules in all). Both pass.
+- Reported: acceptance 8.1%; 23.9% of movable units never moved; mean stub novelty 0.555; 39,657 initial half
+  classes, 27,514 of them singletons; rewiring 2.3 s per draw (median), so F3's 60 s limit is not triggered by
+  rewiring alone.
+G2 runs next.
