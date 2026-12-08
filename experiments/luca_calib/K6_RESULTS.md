@@ -60,11 +60,25 @@ Every filter lands in "not invariant". Broad, two-domain families show the large
        pure prior. They move S by 0.005, but their effect on the multiplier is not separated.
     5. **Real loss of signal.** With 65 tips, gene trees may not localise origins, so the prior dominates. This
        is the reading the lead suggests, and it is the one K7's regime-matched simulation can test.
-  - Checks for rivals 1-2 (a flat-prior and fitted 700-genome multiplier on the same families) need the
-    700-genome uml_rec files. K1 could not get them: data.bris refused connections on 2026-11-19 and 2026-11-20.
-    A retry is cheap and is queued. Otherwise they wait for K7.
-  - S_flat (0.11) compares a flat-prior 65 count with a fitted-prior 700 count, so it is not a like-for-like
-    ratio.
+  - **Rival check, 2026-12-08 (OPS-8, `k6/k6_prior_check.py`, reported only).** Moody et al.'s run-1
+    reconciliations for all 789 common KOs were downloaded from data.bris: 826 files, sha256 of the file hashes
+    `7a859eff…`. The script reproduces their published PPs exactly (Spearman 0.9986, median absolute
+    difference 0).
+    - **Rival 2 confirmed.** At 700 genomes the fitted prior multiplies ΣPP by 30.5 (6.05 flat to 184.6
+      fitted), more than our 16.2. A large multiplier is ordinary, so "16×" was not a lead in itself.
+    - **The pre-fixed reading misfires, because of rival 1.** The flat-prior ratio is S_flat_like = 3.38, which
+      the script's fixed rule reads as "gap already in the likelihoods". But a flat prior gives the root
+      1/129 of the weight at 65 tips and 1/1,399 at 700, a 10.8× difference by construction. So the flat
+      ratio is not prior-free, and that rule cannot be read as written. This is recorded, not hidden.
+    - **Post hoc, exploratory:** giving the root the same prior share (1/129) on both trees yields 20.4 at 65
+      against 39.1 at 700, a ratio of 0.52. On equal prior terms, the 65-genome likelihoods favour the root
+      less than the 700-genome ones. The fitted S of 1.83 arises because the fitted root weight (x_root 92,
+      a 42% prior root share on 129 branches) is far stronger relative to the small tree than Moody et al.'s
+      per-category weights are on 1,399 branches.
+    - **Where this leaves the lead.** The gap does appear to enter through the root-prior fit, but through the
+      prior's root *share* as tree size changes, not the 16× figure. This comes from a post hoc comparison. It
+      stays a possible artefact until K7, and it is not a result.
+
 - **Per-family agreement.** The Spearman correlation between 65 and 700 is 0.375. The deposited comparison
   made before the seal gave a Pearson correlation of 0.27.
 - **Not computed yet:** the Bayes-factor share, the v7 control-set means, and the secondary jackknife J, which
