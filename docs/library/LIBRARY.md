@@ -1,6 +1,6 @@
 # Open Origins paper library
 
-Generated from `library.json` on 2026-12-07. 241 papers: 163 read in full, 78 from the abstract only; 64 imported from `docs/PAPERS.csv`.
+Generated from `library.json` on 2026-12-10. 242 papers: 163 read in full, 79 from the abstract only; 64 imported from `docs/PAPERS.csv`.
 
 Relevance: **core** bears directly on a current study; **useful** feeds a step, a table or a planned test; **context** is background. Citations marked (unverified) have not been checked against the DOI record.
 
@@ -10,7 +10,7 @@ Ideas drawn from these papers are in [IDEAS.md](IDEAS.md). The same library, sea
 - [Building blocks](#building-blocks) (29)
 - [From space](#from-space) (15)
 - [LUCA and the tree of life](#luca-and-the-tree-of-life) (48)
-- [RNA world](#rna-world) (71)
+- [RNA world](#rna-world) (72)
 - [Telling life apart](#telling-life-apart) (25)
 - [Vents and first cells](#vents-and-first-cells) (53)
 
@@ -1604,6 +1604,17 @@ Nesterov-Mueller A, Schmidt D (2026). *BioSystems*. [doi:10.1016/j.biosystems.20
 - **Key results.** Cellular biosynthesis routes follow the two-way split for 17 of 18 amino acids, with aspartate the only shared node. At 140 mM monovalent salt and half surface coverage, film ordering needs a lateral attraction of at least 5.5 kJ/mol per contact. Born barriers for charged HCO3-, HS-, CN- and NH4+ across the apolar core are 44.9-62.8 kBT at core permittivity 3 (27.7-45.6 kBT with a finite-slab correction).
 - **Limits.** (abstract only; paywalled) A model built on the authors' own framework, with no experiment. The 17-of-18 match is a post hoc fit to a scheme with free choices.
 - **Ideas for us.** None for now. Any genetic-code claim like this would need a null for how often a random two-way split of amino acids matches biosynthesis routes this well (relevant to #19).
+
+### Scarcity Made DNA: A Bioenergetic Trigger for the RNA-to-DNA Transition
+
+Radrizzani M (2026). *Journal of Molecular Evolution*. [doi:10.1007/s00239-026-10374-9](https://doi.org/10.1007/s00239-026-10374-9). `radrizzani-2026-scarcity-rna-to-dna` · context · abstract only
+
+- **Question.** Why did heredity move from RNA to DNA, if chemical stability alone exerts no selective pressure?
+- **Tried.** Once replicators used up a bounded nucleotide supply, compartments switched from net synthesis to hydrolytic recycling. RNA's 2'-OH then became a liability, and a backbone without it gained a specific advantage: invisibility to the nucleases a compartment contained (extending Forterre's viral-camouflage proposal to consortia of replicons that alternate between persistence and lysis).
+- **Method and data.** Theoretical argument; no new data. The transition is placed in an RNA cell that already has ribosomes and a nucleotide metabolism, since ribonucleotide reductase and reverse transcriptase presuppose translation.
+- **Key results.** No numbers. Proposes three ancestral eukaryotic genome features (multiple linear chromosomes with telomeres, a tolerated load of mobile elements, an anti-parasite defence recruited into gene regulation) as legacies, sets the model against autogenous accounts of the nucleus, and proposes experiments to separate them. (abstract only)
+- **Limits.** (abstract only) A hypothesis paper; the proposed experiments are not described in the abstract. It concerns a stage after translation evolved, later than the steps our pathway map scores.
+- **Ideas for us.** Context only. Its premise, that nucleotide scarcity turns a compartment toward hydrolysis, is the same RNA-hydrolysis pressure we treat as a cost in the pond route; it argues that pressure is also a selective force, not only a loss.
 
 ### Structural assemblies for an RNA world
 
