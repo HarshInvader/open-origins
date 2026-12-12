@@ -1,6 +1,6 @@
 {
  "_about": "Open Origins paper library. Built 2026-11-19 from the paperwatch sweep and docs/PAPERS.csv (imported: true). read_depth full = full text read; abstract = abstract only. verified = authors, venue and date confirmed against the DOI record. Every number in key_results comes from what was opened. Rendered to LIBRARY.md and site/dist/library.html.",
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "papers": [
   {
    "kind": "Paper",
@@ -7028,6 +7028,60 @@
    "limits": "(abstract only) A hypothesis paper; the proposed experiments are not described in the abstract. It concerns a stage after translation evolved, later than the steps our pathway map scores.",
    "ideas_for_us": "Context only. Its premise, that nucleotide scarcity turns a compartment toward hydrolysis, is the same RNA-hydrolysis pressure we treat as a cost in the pond route; it argues that pressure is also a selective force, not only a loss.",
    "source_opened": "abstract (Springer landing page and Europe PMC record)"
+  },
+  {
+   "kind": "Paper",
+   "in_news": false,
+   "verified": true,
+   "changes_plan": "",
+   "imported": false,
+   "added": "2026-12-12",
+   "touches": [],
+   "url": "https://doi.org/10.3847/1538-4357/aeb937",
+   "id": "sneed-2026-trappist1e-uv-degeneracies",
+   "relevance": "context",
+   "topic": "Telling life apart",
+   "title": "Ultraviolet-driven Atmospheric Degeneracies Challenge Conventional Biosignature Frameworks for Terrestrial Planets with Ultracool M Dwarf Hosts: an Archean-analog TRAPPIST-1 e Case Study",
+   "authors": "Sneed E, Schwieterman E, Peacock S, Wogan N, Lyons T",
+   "year": 2026,
+   "venue": "The Astrophysical Journal",
+   "doi": "10.3847/1538-4357/aeb937",
+   "date": "2026-12-10",
+   "read_depth": "full",
+   "question": "How much does uncertainty in TRAPPIST-1's ultraviolet spectrum change the predicted atmosphere, and the biosignature reading, of an Archean-Earth-like TRAPPIST-1 e with and without a biosphere?",
+   "tried": "Run the same Archean-analog planet under each of four published TRAPPIST-1 UV spectral reconstructions, with abiotic and biotic surface deposition velocities, and compare gas abundances and synthetic transmission spectra.",
+   "method_data": "One-dimensional photochemical model; four TRAPPIST-1 UV spectral energy distribution suites; abiotic versus microbially mediated surface boundary conditions (for example CO uptake); synthetic transmission spectra.",
+   "key_results": "Different stellar UV reconstructions change predicted CH4, CO, O2 and O3 by orders of magnitude. Under one reconstruction an atmosphere with only abiotic deposition and volcanic CH4 keeps spectrally discernible CH4 and O3 together, a potential false-positive disequilibrium biosignature (O3 from abiotic CO2 photolysis). Under every reconstruction, microbial CO consumption alone lets O2 and O3 build up without oxygenic photosynthesis. CO is useful context, not a standalone antibiosignature.",
+   "limits": "Model study of one planet type and one star; no observations. The authors note observability may be hard with current instruments, and that flares, variability and updated photolysis rates are not yet included.",
+   "ideas_for_us": "Context for 'Telling life apart'. It is the atmospheric counterpart of our molecular point: a biosignature reading is only as good as the abiotic baseline it is compared with. If we ever score an atmospheric claim (as with K2-18 b), state the stellar UV input as a named assumption and require the reading to hold across the published reconstructions.",
+   "source_opened": "full text (iopscience.iop.org, CC BY 4.0)"
+  },
+  {
+   "kind": "Preprint",
+   "in_news": false,
+   "verified": true,
+   "changes_plan": "",
+   "imported": false,
+   "added": "2026-12-12",
+   "touches": [],
+   "url": "https://arxiv.org/abs/2612.17295v1",
+   "id": "stadler-2026-hd34700a-methanol-formaldehyde",
+   "relevance": "context",
+   "topic": "From space",
+   "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
+   "authors": "Stadler J, Hernández-Vera C, Benisty M, Zagaria F, Bae J, Booth AS, Facchini S, et al.",
+   "year": 2026,
+   "venue": "arXiv 2612.17295 (accepted in Astronomy & Astrophysics)",
+   "doi": "10.48550/arXiv.2612.17295",
+   "date": "2026-12-10",
+   "read_depth": "abstract",
+   "question": "Can oxygen-bearing complex organic molecules be seen in the gas of a Class II protoplanetary disk, and where do they come from?",
+   "tried": "Deep ALMA Band 6 search of the structured transition disk around the Herbig binary HD 34700A, using Keplerian line shifting and stacking plus matched filtering of the visibilities.",
+   "method_data": "ALMA Band 6 observations; rotational-diagram analysis across three emitting regions.",
+   "key_results": "Six lines identified: one methanol (CH3OH) transition and three para-formaldehyde (p-H2CO) transitions, coinciding with the disk's continuum crescent. Peak H2CO column density log N = 13.6 ± 0.2 cm^-2 at T_rot about 100 K, enclosing the methanol peak. Peak CH3OH/H2CO ratio 4.9 (+1.8/-1.3), read as thermal desorption of both from icy grain mantles, though below other Herbig disks. (abstract only)",
+   "limits": "(abstract only) One disk, a single methanol transition, and an assumed common excitation temperature; the authors say more CH3OH lines are needed.",
+   "ideas_for_us": "Context. Formaldehyde is the formose feedstock (T15) and methanol a major ice component; this adds one more disk with both in the gas phase near where planets form. No quantity here feeds a current step table.",
+   "source_opened": "abstract (arXiv record)"
   }
  ]
 }

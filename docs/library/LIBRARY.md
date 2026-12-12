@@ -1,6 +1,6 @@
 # Open Origins paper library
 
-Generated from `library.json` on 2026-12-10. 242 papers: 163 read in full, 79 from the abstract only; 64 imported from `docs/PAPERS.csv`.
+Generated from `library.json` on 2026-12-12. 244 papers: 164 read in full, 80 from the abstract only; 64 imported from `docs/PAPERS.csv`.
 
 Relevance: **core** bears directly on a current study; **useful** feeds a step, a table or a planned test; **context** is background. Citations marked (unverified) have not been checked against the DOI record.
 
@@ -8,10 +8,10 @@ Ideas drawn from these papers are in [IDEAS.md](IDEAS.md). The same library, sea
 
 ## Topics
 - [Building blocks](#building-blocks) (29)
-- [From space](#from-space) (15)
+- [From space](#from-space) (16)
 - [LUCA and the tree of life](#luca-and-the-tree-of-life) (48)
 - [RNA world](#rna-world) (72)
-- [Telling life apart](#telling-life-apart) (25)
+- [Telling life apart](#telling-life-apart) (26)
 - [Vents and first cells](#vents-and-first-cells) (53)
 
 ## Papers that bear on a current study's plan
@@ -486,6 +486,17 @@ Jesorka A, Pedrueza-Villalmanzo E, Ciftcioglu E, Jedrasik P, Larsen J, Gözen I 
 - **Key results.** Lipids spread, form nanotube networks and transform into spherical compartments on micrometeorites. Archaeal lipids formed protocells preferentially on micrometeorites; E. coli lipids preferred sand and model particles; the reference mix showed no strong preference. Mg, Si and Fe make up 89 to 90% of the particles' elements. One surface had over 40 nanotubes per unit area but few compartments.
 - **Limits.** Modern lipids, not prebiotic amphiphiles; few particles; qualitative surface coverage; particles were solvent- and plasma-cleaned, unlike natural ones.
 - **Ideas for us.** Context only; would matter for a 'from space' delivery-plus-membrane route if we ever add one.
+
+### The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections
+
+Stadler J, Hernández-Vera C, Benisty M, Zagaria F, Bae J, Booth AS, Facchini S, et al. (2026). *arXiv 2612.17295 (accepted in Astronomy & Astrophysics)*. [doi:10.48550/arXiv.2612.17295](https://arxiv.org/abs/2612.17295v1). `stadler-2026-hd34700a-methanol-formaldehyde` · context · abstract only
+
+- **Question.** Can oxygen-bearing complex organic molecules be seen in the gas of a Class II protoplanetary disk, and where do they come from?
+- **Tried.** Deep ALMA Band 6 search of the structured transition disk around the Herbig binary HD 34700A, using Keplerian line shifting and stacking plus matched filtering of the visibilities.
+- **Method and data.** ALMA Band 6 observations; rotational-diagram analysis across three emitting regions.
+- **Key results.** Six lines identified: one methanol (CH3OH) transition and three para-formaldehyde (p-H2CO) transitions, coinciding with the disk's continuum crescent. Peak H2CO column density log N = 13.6 ± 0.2 cm^-2 at T_rot about 100 K, enclosing the methanol peak. Peak CH3OH/H2CO ratio 4.9 (+1.8/-1.3), read as thermal desorption of both from icy grain mantles, though below other Herbig disks. (abstract only)
+- **Limits.** (abstract only) One disk, a single methanol transition, and an assumed common excitation temperature; the authors say more CH3OH lines are needed.
+- **Ideas for us.** Context. Formaldehyde is the formose feedstock (T15) and methanol a major ice component; this adds one more disk with both in the gas phase near where planets form. No quantity here feeds a current step table.
 
 ## LUCA and the tree of life
 
@@ -2014,6 +2025,17 @@ Ohshiro T, Komoto Y, Takaai T, Yoshida T, Washio T, Ramírez-Colón JL, Mclain H
 - **Key results.** Individual enantiomers distinguished with over 80% accuracy; a blind test of 39 amino acids identified identity and chirality with over 50% accuracy; four-amino-acid mixtures quantified with over 66% accuracy. Detection limit 0.03 nM for tryptophan. High-confidence target events were 49.7% of events for Murchison, 28.3% and 25.4% for the desert sites and 6.8% for the blank. In Murchison, glycine was 47.9% of the six-amino-acid panel, alanine 16.9%. D/L ratios matched LC-MS only for some amino acids and samples.
 - **Limits.** Accuracy is modest for a biosignature claim, and agreement with LC-MS is analyte- and sample-dependent. A large share of events in low-abundance samples are background. Only an 11-species panel was targeted.
 - **Ideas for us.** Context for any future 'telling life apart' test: per-event accuracy (over 50% in the blind test, over 80% for single enantiomer pairs) sets how many molecules are needed before an enantiomeric excess can be called, which we could compute as a simple power calculation.
+
+### Ultraviolet-driven Atmospheric Degeneracies Challenge Conventional Biosignature Frameworks for Terrestrial Planets with Ultracool M Dwarf Hosts: an Archean-analog TRAPPIST-1 e Case Study
+
+Sneed E, Schwieterman E, Peacock S, Wogan N, Lyons T (2026). *The Astrophysical Journal*. [doi:10.3847/1538-4357/aeb937](https://doi.org/10.3847/1538-4357/aeb937). `sneed-2026-trappist1e-uv-degeneracies` · context · full text
+
+- **Question.** How much does uncertainty in TRAPPIST-1's ultraviolet spectrum change the predicted atmosphere, and the biosignature reading, of an Archean-Earth-like TRAPPIST-1 e with and without a biosphere?
+- **Tried.** Run the same Archean-analog planet under each of four published TRAPPIST-1 UV spectral reconstructions, with abiotic and biotic surface deposition velocities, and compare gas abundances and synthetic transmission spectra.
+- **Method and data.** One-dimensional photochemical model; four TRAPPIST-1 UV spectral energy distribution suites; abiotic versus microbially mediated surface boundary conditions (for example CO uptake); synthetic transmission spectra.
+- **Key results.** Different stellar UV reconstructions change predicted CH4, CO, O2 and O3 by orders of magnitude. Under one reconstruction an atmosphere with only abiotic deposition and volcanic CH4 keeps spectrally discernible CH4 and O3 together, a potential false-positive disequilibrium biosignature (O3 from abiotic CO2 photolysis). Under every reconstruction, microbial CO consumption alone lets O2 and O3 build up without oxygenic photosynthesis. CO is useful context, not a standalone antibiosignature.
+- **Limits.** Model study of one planet type and one star; no observations. The authors note observability may be hard with current instruments, and that flares, variability and updated photolysis rates are not yet included.
+- **Ideas for us.** Context for 'Telling life apart'. It is the atmospheric counterpart of our molecular point: a biosignature reading is only as good as the abiotic baseline it is compared with. If we ever score an atmospheric claim (as with K2-18 b), state the stellar UV input as a named assumption and require the reading to hold across the published reconstructions.
 
 ## Vents and first cells
 
