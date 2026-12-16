@@ -1,6 +1,6 @@
 # Open Origins paper library
 
-Generated from `library.json` on 2026-12-12. 244 papers: 164 read in full, 80 from the abstract only; 64 imported from `docs/PAPERS.csv`.
+Generated from `library.json` on 2026-12-16. 248 papers: 165 read in full, 83 from the abstract only; 64 imported from `docs/PAPERS.csv`.
 
 Relevance: **core** bears directly on a current study; **useful** feeds a step, a table or a planned test; **context** is background. Citations marked (unverified) have not been checked against the DOI record.
 
@@ -10,8 +10,8 @@ Ideas drawn from these papers are in [IDEAS.md](IDEAS.md). The same library, sea
 - [Building blocks](#building-blocks) (29)
 - [From space](#from-space) (16)
 - [LUCA and the tree of life](#luca-and-the-tree-of-life) (48)
-- [RNA world](#rna-world) (72)
-- [Telling life apart](#telling-life-apart) (26)
+- [RNA world](#rna-world) (73)
+- [Telling life apart](#telling-life-apart) (29)
 - [Vents and first cells](#vents-and-first-cells) (53)
 
 ## Papers that bear on a current study's plan
@@ -1204,6 +1204,17 @@ Hauf S, Baidya L, Nakamura R, Fine JL, Guyen HT, Moses A, Dindo M (2026). *bioRx
 - **Limits.** Preprint, not peer reviewed. Abstract only: the full text returned a bot block (403), so no rates, concentrations or alcohol levels were seen. Needs millimolar-scale nucleotides plus an alcohol or diol; whether such conditions are plausible on early Earth is not shown in the abstract.
 - **Ideas for us.** In the step tables (B3), add a nucleotide-condensate option to the compartment step and to the RNA-hydrolysis hand-off of the pond route, scored as 'preprint, one lab' until replicated. Record what nucleotide and diol concentrations it needs once the full text is readable, and check them against the phosphate and nucleotide supply rows.
 
+### Origin of homochirality from templating of RNA oligomers
+
+Higgs P (2026). *Journal of the Royal Society Interface*. [doi:10.1098/rsif.2026.0580](https://doi.org/10.1098/rsif.2026.0580). `higgs-2026-homochirality-rna-templating` · useful · abstract only · in news · touches #4, #5
+
+- **Question.** Could homochirality arise from non-enzymatic templating of short RNA strands, without a monomer supply that already has an enantiomeric excess?
+- **Tried.** Simulate templated primer extension with D and L forms of A and U, and ask when a racemic system breaks symmetry.
+- **Method and data.** Computer simulations of non-enzymatic RNA templating with two bases (A, U) in both D and L forms; closed and open (monomer influx, dilution or growth and division) settings.
+- **Key results.** (abstract only) Mixed-chirality strands are quickly eliminated because they do not support efficient primer extension, leaving a segregated mix of all-D and all-L strands. Symmetry then breaks in three cases: in a closed system if monomers can racemize; in an open system with monomer influx if D and L strands inhibit each other through temporary hybrid duplexes that cannot be extended; and in an open system held at constant total strand concentration by dilution or growth and division. In all three, breaking starts from concentration fluctuations, with no initial enantiomeric excess needed. The author concludes short non-functional oligomers became homochiral before functional ribozymes, and that homochirality passed from RNA to other molecules.
+- **Limits.** (abstract only) Simulation, not experiment; two bases only; the kinetic parameters and how they were chosen could not be checked (the publisher page refused our client). Whether the cross-inhibition the model needs matches measured rates is not stated in the abstract.
+- **Ideas for us.** Gives a scored alternative to IDEAS #8: chirality as an outcome of copying rather than a required input. Each of the three conditions (monomer racemization, D/L cross-inhibition, constant total strand concentration) can be a named assumption in the copying step. Essex et al. 2026 (heterochiral bridges inhibit, a terminal L stops extension) is the measured side of the second condition. See IDEAS #16.
+
 ### Enhanced Fidelity and Sequence Generality of an RNA Polymerase Ribozyme
 
 Horning DP, Nasser S, Joyce GF (2026). *bioRxiv*. [doi:10.64898/2026.10.18.759947](https://doi.org/10.64898/2026.10.18.759947). `horning-2026-polymerase-fidelity` · useful · abstract only · in news · touches #2, #18, #12
@@ -1784,6 +1795,17 @@ Rutter LA, Sharma A, Seet I, Obeh Alobo D, Goto A, Cronin L (2026). *Proceedings
 - **Ideas for us.** For #22: their Zenodo deposit (10.5281/zenodo.20586263) gives MA for NIST, and the paper reports MA by bond count for COCONUT vs PubChem; we can rerun our size-matched test on it and check whether natural products sit below PubChem at every bond count, as their Fig. 5C says. For #7: their MS1 to MA model error versus a molecular-weight power law (0.04 vs 0.12) is a template for our 'does AI beat size' test; we can ask the same question for classification instead of regression. Code: github.com/croningp/assemblycpp-v5.
 - **Changes a current plan.** #22 red-team should cite this paper's own size-matched result: at equal bond count PubChem molecules have higher MA than natural products (their Fig. 5C, SI Fig. S13), which agrees with our finding that biotic > abiotic at matched size fails. No biotic/abiotic control was run, so it does not rescue the AI positive.
 
+### General Assembly Spaces of Assembly Theory and Molecular Assembly Index
+
+Bieniawski W, Łukaszyk S, Masierak P, Tworz S (2026). *Preprints.org 202612.1568*. [doi:10.20944/preprints202612.1568.v1](https://doi.org/10.20944/preprints202612.1568.v1). `bieniawski-2026-general-assembly-spaces` · useful · abstract only · touches #7, #22
+
+- **Question.** How should the assembly index be defined for general objects and for molecules that have several valid molecular graphs?
+- **Tried.** Define a general assembly space with a binary set-valued joining operation, and define a molecule's assembly index as the minimum over its molecular graphs.
+- **Method and data.** Mathematical definitions and proofs; no data.
+- **Key results.** (abstract only) A molecule can have several molecular graphs with different assembly indices, for example its Kekulé structures; the authors define the molecular assembly index as the minimum over them. The collective (joint) index of an ensemble need not be attained on the graphs that give the individual minima. The collective index of m strings or molecular graphs equals the index of one constructed string or graph minus 2(m-1).
+- **Limits.** (abstract only) Preprint, not peer reviewed; the full text did not render for our client. No numbers on how often Kekulé choice changes MA in real molecules.
+- **Ideas for us.** Our #7 MA values came from one RDKit molfile per molecule, which fixes a single Kekulé structure. If MA changes across Kekulé forms, ring-rich abiotic scaffolds are the molecules most exposed, and that is where our 'biotic below abiotic' direction came from. Check it: IDEAS #17.
+
 ### Spatial patterning and selection: How the environment shapes molecular complexity
 
 Champagne-Ruel A, Kempes CP, Mathis C (2026). *PNAS Nexus 5(10):pgag304*. [doi:10.1093/pnasnexus/pgag304](https://doi.org/10.1093/pnasnexus/pgag304). `champagne-ruel-2026-spatial-patterning-assembly` · useful · full text · touches #7, #22
@@ -2014,6 +2036,28 @@ Davila A, Hoehler T, Shkolyar S, Nuevo M, Rogers K, Barge LM, Bouquet A, Buffo J
 - **Key results.** Five takeaways: a large abiotic background can mimic, obscure and alter biosignatures; life detection marks a sharp jump in mission complexity; ocean worlds are a distinct class; community lab standards are needed; a predictive framework for abiotic chemical evolution would give a baseline.
 - **Limits.** (abstract only) Consensus report, no new data.
 - **Ideas for us.** Supports framing #7/#22 as 'what does the abiotic background look like' rather than 'is there a threshold'.
+
+### Abiogenesis on Different Star Types: A Photochemical Dissipative Structuring Perspective
+
+Ledesma A, Michaelian K (2026). *The Planetary Science Journal*. [doi:10.3847/psj/aec394](https://doi.org/10.3847/psj/aec394). `ledesma-michaelian-2026-abiogenesis-star-types` · context · full text
+
+- **Question.** Under the thermodynamic dissipation theory of the origin of life, which main-sequence star types could host carbon-based abiogenesis on an Earth-like planet?
+- **Tried.** Treat abiogenesis as UV-photon-dissipation-driven structuring of pigments, and compare productive soft-UV flux with destructive hard-UV flux at the surface across star types.
+- **Method and data.** Black-body spectra (O7 V to M2 V) normalised to Earth's solar constant; an early Archean Earth-like atmosphere; productive band 205-320 nm and degrading band below 205 nm; stationary concentrations and rise times with chemical degradation rate constants k = 1e-7, 1e-6 and 1e-5 per second.
+- **Key results.** At k = 1e-6 per second (half-life 8 days), F, G and K stars give the highest stationary concentrations of fundamental molecules, with rise times of weeks to months. Quiescent M stars give about 1e-7 of the G-star concentration and need years; flaring M stars about 1e-6. O stars give about 1e-6 of G and B stars more than five orders of magnitude less; A stars about two orders less. The authors conclude Earth-like carbon life is likely only around F, G and high-mass K stars, intelligent life only around G stars.
+- **Limits.** Conditional on the dissipation theory being right; black-body spectra rather than real stellar spectra; one atmosphere type, and the authors note any atmosphere that blocks soft UV-C would stop the mechanism. No observation tests it.
+- **Ideas for us.** Context only. It is a habitability ranking that follows from one origin theory, not evidence for it. Useful as a contrast with Sneed et al. 2026 (stellar UV uncertainty breaks biosignature readings): both make the UV input a first-order assumption for any claim about life around M dwarfs.
+
+### A Note on "Assembly Theory: Optimal Joint Assembly Spaces and Assembly Space Energy"
+
+Łukaszyk S, Masierak P, Newton T, Tworz S (2026). *IPI Letters*. [doi:10.59973/ipil.482](https://doi.org/10.59973/ipil.482). `lukaszyk-2026-ojas-conjectures-disproved` · context · abstract only · touches #7, #22
+
+- **Question.** Do the three conjectures on optimal joint assembly spaces (SOJAS, MOJAS, COJAS) from the authors' earlier paper hold?
+- **Tried.** Search for counterexamples among unary and binary string pairs.
+- **Method and data.** Exhaustive enumeration of unary pairs up to length 1500, plus worked small cases.
+- **Key results.** (abstract only) All three conjectures are disproved. The unary pair {382, 1387} admits no singly optimal joint assembly space, and is the only such pair up to length 1500. The pair {77, 83} admits four SOJASs of size 14, four MOJASs of size 13 and a COJAS of size 10.
+- **Limits.** (abstract only) Pure combinatorics on strings; no molecular or biosignature claim.
+- **Ideas for us.** Context for #7/#22: joint assembly spaces of ensembles are not unique and the different optimality notions disagree, so any ensemble-level assembly number (as used for mixtures) needs its definition stated.
 
 ### Chiral discrimination of amino acids in meteorite and desert soil extracts via single-molecule nanogap conductance
 

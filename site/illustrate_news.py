@@ -672,7 +672,30 @@ def asgard_sieve(seed):
     return im
 
 
+def handed_sorting(seed):
+    """Left: short mixed light/rust strands breaking apart. Right: an all-light and an all-rust strand grow on templates, light ahead."""
+    im, d, rng = base(seed, water=0.1, rock=0.82)
+    for k in range(4):  # mixed-handed fragments drifting apart
+        x0, y0 = 220 + (k % 2) * 200, 280 + k * 140
+        for i in range(4):
+            x, y = x0 + i * 46 + (i >= 2) * 30, y0 + rng.randint(-8, 8) + (i >= 2) * 24
+            circ(d, x, y, 16, fill=RUST if (i + k) % 2 else SURF, outline=INK, width=4)
+        d.line([(x0 + 16, y0), (x0 + 30, y0)], fill=INK, width=4)
+    for y, fill, length in ((330, SURF, 9), (660, RUST, 5)):  # segregated strands copying
+        d.line([(820, y), (1600, y)], fill=INK, width=8)  # template
+        for i in range(9):
+            d.line([(860 + i * 86, y), (860 + i * 86, y + 40)], fill=MUTED, width=3)
+        pts = [(860 + i * 86, y + 62) for i in range(length)]
+        for a, b in zip(pts, pts[1:]):
+            d.line([a, b], fill=INK, width=5)
+        for x, yy in pts:
+            circ(d, x, yy, 17, fill=fill, outline=INK, width=4)
+    accent(d, [(1640, 350), (1680, 392), (1640, 434)])  # mark the hand that pulls ahead
+    return im
+
+
 DRAW = {
+    "rna-copying-could-sort-handedness": handed_sorting,
     "bennu-holds-abiotic-phosphoesters": bennu_crust,
     "asgard-gene-share-hinges-on-a-filter": asgard_sieve,
     "vent-copper-makes-cyanide": vent_copper,

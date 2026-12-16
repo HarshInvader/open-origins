@@ -156,3 +156,21 @@ Ranked by how much each one would tell us per unit of work, and by whether it be
 - **Open data.** Paper tables. No new deposit is needed.
 - **Current study.** The pathway map (#4/#5). A new hashed rule version would be needed.
 - **Triage (2026-12-08): ranked above #13.** It has a natural example and costs no compute, but it is paper work on a dormant line; bundle it with #13 into one rule-version bump.
+
+## Added 2026-12-16 (paper watch)
+
+### 16. Chirality as an outcome of copying, not only an input (bears on #4/#5; revises #8)
+
+- **Source.** Higgs 2026, J R Soc Interface, doi:10.1098/rsif.2026.0580 (abstract only). In simulated non-enzymatic templating, mixed-chirality strands die out, and a segregated D/L mix breaks symmetry from fluctuations if monomers racemize (closed system), if D and L strands cross-inhibit through unextendable hybrid duplexes (open system), or if total strand concentration is held constant by dilution or division.
+- **The idea.** #8 makes near-homochiral nucleotides a required input to the copying step. Score the copying step both ways: as now, and with chirality as an outcome under each of Higgs's three conditions, each a named assumption. Then ask which routes close only under one of the two framings.
+- **What's untested.** Whether the cross-inhibition the model needs matches measured rates. Essex et al. 2026 (heterochiral bridges inhibit, a terminal L-nucleotide stops extension) is the closest measurement, but neither abstract gives numbers to compare.
+- **Open data.** None yet; the full texts of Higgs 2026 and Essex et al. 2026 are needed first.
+- **Current study.** The pathway map (#4/#5). Bundle with #13 and #15 into one hashed rule-version bump when that line is active again.
+
+### 17. Kekulé-form sensitivity of the #7 assembly indices (bears on #7/#22)
+
+- **Source.** Bieniawski, Łukaszyk et al. 2026, Preprints.org, doi:10.20944/preprints202612.1568.v1 (abstract only; preprint). A molecule's Kekulé structures can have different assembly indices; they define molecular MA as the minimum over them.
+- **The idea.** `experiments/assembly_null/compute_ma.py` passes one RDKit molfile per molecule, so each MA uses a single Kekulé structure. Recompute MA as the minimum over all Kekulé structures (RDKit's resonance enumeration) for the aromatic molecules in M_HA, and report whether the biotic-minus-abiotic gap (−0.52, CI −0.60 to −0.44) and the ΔAUC over MW + HA (0.061) move.
+- **What's untested.** How often Kekulé choice changes MA at ≤17 heavy atoms, and whether it falls more on the ring-rich GDB scaffolds that drove the wrong-direction result.
+- **Open data.** The #7 molecule sets already in `experiments/assembly_null/`; assembly-theory and RDKit are open source.
+- **Current study.** #7 is finished. This is a robustness note, reported separately; it does not reopen the sealed result. Pair it with #12 if #7/#22 work resumes.

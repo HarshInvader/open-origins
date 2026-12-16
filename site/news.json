@@ -705,6 +705,26 @@
   },
   "items": [
     {
+      "id": "rna-copying-could-sort-handedness",
+      "section": "latest",
+      "date": "2026-12-01",
+      "kind": "Paper",
+      "head": "RNA copying itself could have picked life's handedness, with no head start needed, in simulations (Higgs)",
+      "who": "Higgs P",
+      "venue": "Journal of the Royal Society Interface",
+      "url": "https://doi.org/10.1098/rsif.2026.0580",
+      "verified": true,
+      "gist": "In simulated template copying, mixed-handed RNA strands die out, and random swings then let one hand take over in three plausible settings.",
+      "plain": "Life's RNA is built from only one mirror form of its sugar, but early chemistry would have made both forms equally. Most explanations need some outside push that favours one hand first. This study simulated short RNA strands copying each other without enzymes. Strands that mix both hands copy badly, so they disappear and leave all-left and all-right strands side by side. Then, under any of three conditions, a chance excess of one hand grows until it wins. If this is right, handedness was settled by copying, before RNA did anything useful. It is a computer model; nobody has yet shown it in a test tube.",
+      "tech": "Abstract only (publisher page refused our client). Simulations of non-enzymatic templating with A and U in D and L forms. Mixed-chirality strands are eliminated because they do not support efficient primer extension. Symmetry breaking of the segregated D/L mix occurs (1) in a closed system if monomers can racemize, (2) in an open system with monomer influx if D and L strands cross-inhibit through hybrid duplexes that cannot be extended, (3) in an open system at constant total strand concentration (dilution or growth and division). In each case breaking starts from concentration fluctuations, with no initial enantiomeric excess. Two bases only; parameter choices not checked by us.",
+      "borrow": "It challenges the assumption behind our IDEAS #8 and the Essex et al. item: that the copying step in the pathway map (#4/#5) needs near-homochiral nucleotides as an input. A sealed variant would score chirality both ways, as an input and as an outcome of copying under Higgs's three conditions, and ask whether any route closes only under one of them (IDEAS #16).",
+      "status": "planned",
+      "topic": "RNA world",
+      "library_ids": [
+        "higgs-2026-homochirality-rna-templating"
+      ]
+    },
+    {
       "id": "bennu-holds-abiotic-phosphoesters",
       "section": "latest",
       "date": "2026-12-02",
