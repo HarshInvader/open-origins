@@ -705,6 +705,26 @@
   },
   "items": [
     {
+      "id": "measured-stalls-lengthen-rna-copies",
+      "section": "latest",
+      "date": "2026-12-16",
+      "kind": "Preprint",
+      "head": "Measured stalls after copying mistakes could roughly double the RNA length that survives enzyme-free copying (Acikgoz, Szostak et al.)",
+      "who": "Acikgoz O, Nisler C, Essex J, Szostak JW",
+      "venue": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.15.774282",
+      "verified": true,
+      "gist": "A wrong letter at the end of a growing RNA copy slows the next step 4 to 36 times; at low feedstock that could lift the error limit from 17 to 37 letters, but one wrong pair (U:G) speeds copying up instead.",
+      "plain": "Copying RNA without enzymes makes many mistakes, and too many mistakes wipe out any useful sequence. One way out is that a mistake makes the copy pause. Clean copies then finish first and get copied again, so errors thin out over rounds. This lab measured that pause for the first time across all twelve wrong pairings. Most wrong pairs slowed the next step a lot. With little feedstock around, the effect could raise the longest copyable sequence from 17 to 37 letters, near the size of the smallest useful RNA enzymes. One wrong pair, U with G, does the opposite and speeds copying up. It is a preprint and tests one kind of building block.",
+      "tech": "Primer extension with 2-aminoimidazolium-bridged C*C dinucleotides on one construct (12-nt primer, 26-nt template, helper strand); Michaelis-Menten kobs,max and Km after 4 Watson-Crick and 12 mismatched terminal pairs, plus melting studies and MD on 6 pairs. Post-mismatch kobs,max 4 to 36 times lower than post-Watson-Crick, except U:G (stalling factor 0.35, faster than U:A). Km up to 26-fold higher after mismatches. With µ=0.06, an average stall factor of 13 (10 mM C*C) moves the maximum genome length from 17 to 23 nt; at 0.1 mM the average factor is 63 and the limit becomes 37 nt. Averages are weighted with earlier sequencing data that, by the authors' account, did not fully match the stall factors. Only the next step's rate is measured, not full-length fidelity. Data on Zenodo (10.5281/zenodo.25212227). Read in full (bioRxiv, CC BY).",
+      "borrow": "It gives measured numbers for the kinetic error-filtering option we logged after Göppel et al. ('early-mistakes-stall-rna-copies'): when that option enters the RNA-world copying step, it uses stall factors 13 and 63 as two named substrate settings and treats U:G as a pair that speeds copying. It does not reopen our closed QT45 error-threshold line (T18/T18b), which failed because the threshold could not be identified from the landscape. New test idea in IDEAS #18: how much the U:G exception erodes the gain for G/U-rich sequences.",
+      "status": "planned",
+      "topic": "RNA world",
+      "library_ids": [
+        "acikgoz-2026-post-mismatch-stalling"
+      ]
+    },
+    {
       "id": "rna-copying-could-sort-handedness",
       "section": "latest",
       "date": "2026-12-01",

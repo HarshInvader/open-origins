@@ -1,18 +1,18 @@
 # Open Origins paper library
 
-Generated from `library.json` on 2026-12-16. 248 papers: 165 read in full, 83 from the abstract only; 64 imported from `docs/PAPERS.csv`.
+Generated from `library.json` on 2026-12-18. 251 papers: 167 read in full, 84 from the abstract only; 64 imported from `docs/PAPERS.csv`.
 
 Relevance: **core** bears directly on a current study; **useful** feeds a step, a table or a planned test; **context** is background. Citations marked (unverified) have not been checked against the DOI record.
 
 Ideas drawn from these papers are in [IDEAS.md](IDEAS.md). The same library, searchable, is `library.html` on the project site.
 
 ## Topics
-- [Building blocks](#building-blocks) (29)
+- [Building blocks](#building-blocks) (30)
 - [From space](#from-space) (16)
 - [LUCA and the tree of life](#luca-and-the-tree-of-life) (48)
-- [RNA world](#rna-world) (73)
+- [RNA world](#rna-world) (74)
 - [Telling life apart](#telling-life-apart) (29)
-- [Vents and first cells](#vents-and-first-cells) (53)
+- [Vents and first cells](#vents-and-first-cells) (54)
 
 ## Papers that bear on a current study's plan
 
@@ -251,6 +251,17 @@ Miller (1953). *Science 117:528-529*. [doi:10.1126/science.117.3046.528](https:/
 - **Key results.** Electric discharge through CH4, NH3, H2O and H2 produced amino acids.
 - **Limits.** (abstract only) Landmark; no yields quoted. Full text not read: Closed access (OpenAlex oa=closed); no open copy.
 - **Ideas for us.** Already in the paper ledger (docs/PAPERS.csv).
+
+### Geomagnetic Focusing and Freeze–Thaw Cycling as Coupled Stages for Prebiotic Chemistry on Early Earth
+
+Kato S (2026). *The Science of Nature*. [doi:10.1007/s00114-026-02205-0](https://doi.org/10.1007/s00114-026-02205-0). `kato-2026-geomagnetic-focusing-freeze-thaw` · context · full text
+
+- **Question.** Could atmospheric chemistry focused by the geomagnetic field, followed by freeze concentration at the surface, jointly raise local precursor concentrations?
+- **Tried.** A sequential mechanism: energetic particles drive atmospheric radiation chemistry, persistent products are deposited, and liquid microphases in ice concentrate and preserve them.
+- **Method and data.** A zero-dimensional linear model (production times a focusing factor, minus first-order loss), daily steps over 30 years with a cold phase of 70% of each year; four scenarios (uniform or focused production, with or without freeze-thaw) and a sensitivity sweep. No new experiments or data.
+- **Key results.** With the illustrative inputs (focusing factor A = 20, residual liquid fraction 0.03, half-life 120 days liquid and 1200 days cold), freeze concentration alone gives an approximately 33-fold increase by construction, and the combined scenario exceeds either process alone. Sensitivity covers A = 1 to 100 and freeze-concentration factors from approximately 100 to 2.
+- **Limits.** Model only; the focusing factor, half-lives and liquid fraction are assumed, not measured; complete solute exclusion from ice is assumed; atmospheric survival, transport and deposition are not resolved. The author states the claim is conditional and lists tests. Code available only on request.
+- **Ideas for us.** Context. A concentration mechanism, not a synthesis route; it adds nothing to score in the pathway map until a product and its measured atmospheric yield are named.
 
 ### Shared chemistry and complementarity between water microdroplets and arc plasmas in prebiotic chemistry on early Earth
 
@@ -1020,6 +1031,17 @@ Xavier JC, Kauffman S (2022). *Philos. Trans. R. Soc. A 380:20210244*. [doi:10.1
 - **Ideas for us.** Scouted 2026-11-25 (docs/NEW_STUDIES_2026-11-25.md): dropped, because the deposit could not be confirmed and it would repeat experiments/raf_null.
 
 ## RNA world
+
+### Post-Mismatch Stalling Suppresses Errors in Nonenzymatic RNA Replication
+
+Acikgoz O, Nisler C, Essex J, Szostak JW (2026). *bioRxiv*. [doi:10.64898/2026.12.15.774282](https://doi.org/10.64898/2026.12.15.774282). `acikgoz-2026-post-mismatch-stalling` · core · full text · in news · touches #2, #12, #4, #5, T18
+
+- **Question.** How much does a mismatch at the primer end slow the next step of non-enzymatic RNA copying, and how far does that move the error threshold?
+- **Tried.** Post-mismatch stalling: copies that pick up an error finish later than clean copies, so errors are diluted out over rounds of replication.
+- **Method and data.** Primer extension with 2-aminoimidazolium-bridged cytidine dinucleotides (C*C) on one primer-template-helper construct; Michaelis-Menten kinetics after 4 Watson-Crick and 12 mismatched terminal pairs; melting studies of all 16 end pairs; MD simulations of 6 pairs; follow-up tests without the helper, with other substrates, Mg2+ and temperature. Average stall factors weighted by earlier sequencing data (Duzdevich et al. 2021).
+- **Key results.** With one exception, the maximum extension rate after a mismatch was 4 to 36 times lower than after a Watson-Crick pair. The exception is U:G: extension after it was faster than after U:A (stalling factor 0.35). Mismatches also weaken substrate binding, with Km up to 26-fold higher. Stalling is stronger at low substrate concentration. With an error rate of 6% (µ=0.06), an average stalling factor of 13 extends the maximum genome length from 17 to 23 nucleotides; at 0.1 mM C*C the average stalling factor is 63, which raises the threshold from 17 to 37 nucleotides. Gel and kinetics data on Zenodo (10.5281/zenodo.25212227).
+- **Limits.** Preprint, not peer reviewed. One substrate (C*C) at one site in one construct; only U:G was tested in other contexts. Measures the rate of the next step, not full-length fidelity. The average stall factor is weighted with sequencing data from a different experiment, which the authors say did not fully match. The length gain assumes clean copies re-enter replication first; stalled copies are still completed eventually. The U:G speed-up works against fidelity.
+- **Ideas for us.** Gives measured stall factors for the kinetic error-filtering option we logged with Göppel et al. (copying step of the RNA-world model; news item 'early-mistakes-stall-rna-copies'). Use 13 (10 mM) and 63 (0.1 mM) as two named settings, and keep U:G as a pair that speeds copying instead of stalling it. See IDEAS #18. It does not reopen T18/T18b: those were closed because the threshold was not identifiable from QT45's landscape, not for lack of a stall term.
 
 ### Prebiotic gas flow environment enables isothermal nucleic acid replication
 
@@ -2288,6 +2310,17 @@ Schlikker ML, Hoffmann NK, Metzger S, Moral-Pombo J, Tüysüz H, Martin WF (2026
 - **Key results.** Pd0 catalyzes phosphite oxidation to phosphate and H2; an unidentified reactive intermediate (possibly metaphosphate) phosphorylates glycerol, ribose, glucose, serine and cytidine; pyrophosphate, polyphosphates, ADP, phosphocreatine and acetyl phosphate also form; acetyl phosphate overnight at 25 C with 8% yield; no sulfur required.
 - **Limits.** (abstract only) Yields other than acetyl phosphate, controls and catalyst loadings not read here (partly summarized in the BBA paper).
 - **Ideas for us.** Same as the BBA entry: a Pd0/phosphite step for the vent route table.
+
+### Why nature chose phosphite
+
+Schlikker ML, Martin WF (2026). *Trends in Biochemical Sciences*. [doi:10.1016/j.tibs.2026.12.001](https://doi.org/10.1016/j.tibs.2026.12.001). `schlikker-martin-2026-why-phosphite` · useful · abstract only · touches #4, #5
+
+- **Question.** How did phosphate first enter metabolism, given that phosphate chemistry explains its use in life but not its entry?
+- **Tried.** Hydrothermal, metal-catalysed phosphorylation by phosphite as a biomimetic alternative to wet-dry cycles and non-physiological activating reagents.
+- **Method and data.** Opinion/review article. (abstract only)
+- **Key results.** (abstract only) Argues that hydrothermal, metal-catalysed phosphorylation by phosphite challenges traditional routes, and that prebiotic phosphorylation must have been compatible with translation and enzymatic metabolism. No new data in the abstract.
+- **Limits.** (abstract only) A short opinion piece from the group whose Pd0/phosphite experiments it promotes; the full text is paywalled.
+- **Ideas for us.** Adds a scoring rule to the vent route table of the pathway map: a phosphorylation step must be compatible with translation and enzymatic metabolism. Read with Schlikker et al. 2026 (FEBS J; Pd0/phosphite) and Baidya et al. 2026 (phosphite from mafic rocks), already in the library. Contrast with IDEAS #15 (drying as the route).
 
 ### Introduction to random rule-based chemical networks
 

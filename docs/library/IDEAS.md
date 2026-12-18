@@ -174,3 +174,13 @@ Ranked by how much each one would tell us per unit of work, and by whether it be
 - **What's untested.** How often Kekulé choice changes MA at ≤17 heavy atoms, and whether it falls more on the ring-rich GDB scaffolds that drove the wrong-direction result.
 - **Open data.** The #7 molecule sets already in `experiments/assembly_null/`; assembly-theory and RDKit are open source.
 - **Current study.** #7 is finished. This is a robustness note, reported separately; it does not reopen the sealed result. Pair it with #12 if #7/#22 work resumes.
+
+## Added 2026-12-18 (paper watch)
+
+### 18. Measured stall factors in the copying step, with the U:G leak (bears on #2/#12 and the copying step of #4/#5)
+
+- **Source.** Acikgoz, Nisler, Essex & Szostak 2026, bioRxiv, doi:10.64898/2026.12.15.774282 (full text; preprint). After a terminal mismatch the next step slows 4 to 36 times, except U:G, which speeds it up (stalling factor 0.35). With µ = 0.06, average stall factors of 13 (10 mM C*C) and 63 (0.1 mM) move the maximum copyable length from 17 to 23 and 37 nt.
+- **The idea.** When the kinetic error-filtering option (from Göppel et al., news item `early-mistakes-stall-rna-copies`) enters the copying step, use the measured per-pair factors rather than one average. Then ask how much the U:G exception costs for templates rich in G and U, where U:G mispairs can form, against templates with few of them.
+- **What's untested.** Whether the length gain holds when stall factors are per pair and sequence-dependent rather than averaged, and how much the U:G speed-up erodes it. The paper measures one substrate on one construct.
+- **Open data.** The kinetics on Zenodo (10.5281/zenodo.25212227); a short stochastic copying simulation, no new data needed.
+- **Current study.** None running. T18/T18b stay closed: they failed on identifiability, not on a missing stall term.

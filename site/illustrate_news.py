@@ -694,7 +694,42 @@ def handed_sorting(seed):
     return im
 
 
+def measured_stalls(seed):
+    """Three copies on templates, each over a row of tick marks for time: a clean copy runs far; a copy with a rust
+    mistake waits through a long empty gap before inching on; a copy with a half-rust (wobble) mistake runs on unhindered."""
+    im, d, rng = base(seed, water=0.1, rock=0.82)
+    rows = ((None, 11, 0), (3, 6, 3), (3, 11, 0))  # (mistake position, beads, empty slots after mistake)
+    for k, (err, n, gap) in enumerate(rows):
+        y = 230 + k * 190
+        d.line([(300, y), (1500, y)], fill=INK, width=8)  # template
+        for i in range(13):
+            d.line([(340 + i * 88, y), (340 + i * 88, y + 40)], fill=MUTED, width=3)
+        xs = [340 + i * 88 for i in range(n)]
+        if err is not None and gap:
+            xs = xs[:err + 1] + [x + gap * 88 for x in xs[err + 1:]]
+        pts = [(x, y + 62) for x in xs]
+        for a, b in zip(pts, pts[1:]):
+            if b[0] - a[0] > 100:   # the stall: a dotted pause
+                for x in range(int(a[0]) + 30, int(b[0]) - 20, 34):
+                    circ(d, x, a[1], 4, fill=MUTED, outline=MUTED, width=1)
+            else:
+                d.line([a, b], fill=INK, width=5)
+        for i, (x, yy) in enumerate(pts):
+            if err is not None and i == err:
+                if k == 2:   # wobble pair: half rust, half light
+                    circ(d, x, yy, 17, fill=SURF, outline=INK, width=4)
+                    d.pieslice((x - 17, yy - 17, x + 17, yy + 17), 90, 270, fill=RUST)
+                    circ(d, x, yy, 17, outline=INK, width=4)
+                else:
+                    circ(d, x, yy, 17, fill=RUST, outline=INK, width=4)
+            else:
+                circ(d, x, yy, 17, fill=SURF, outline=INK, width=4)
+    accent(d, [(640, 528), (700, 546), (790, 552), (880, 546), (940, 528)])  # underline the pause
+    return im
+
+
 DRAW = {
+    "measured-stalls-lengthen-rna-copies": measured_stalls,
     "rna-copying-could-sort-handedness": handed_sorting,
     "bennu-holds-abiotic-phosphoesters": bennu_crust,
     "asgard-gene-share-hinges-on-a-filter": asgard_sieve,
