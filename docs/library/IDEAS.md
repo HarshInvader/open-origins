@@ -184,3 +184,13 @@ Ranked by how much each one would tell us per unit of work, and by whether it be
 - **What's untested.** Whether the length gain holds when stall factors are per pair and sequence-dependent rather than averaged, and how much the U:G speed-up erodes it. The paper measures one substrate on one construct.
 - **Open data.** The kinetics on Zenodo (10.5281/zenodo.25212227); a short stochastic copying simulation, no new data needed.
 - **Current study.** None running. T18/T18b stay closed: they failed on identifiability, not on a missing stall term.
+
+## Added 2026-12-20 (paper watch)
+
+### 19. An open-ocean exclusion rule for cyanide steps (bears on #4/#5/#17/#20; pairs with #7 and #13)
+
+- **Source.** Kovács 2026, Research Square, doi:10.21203/rs.3.rs-12078010/v1 (full text; preprint). In 800,000 Monte Carlo draws across four early-atmosphere scenarios, bulk-ocean HCN never reached 1e-3 M (maximum 6.3e-4 M; medians 3.9e-9 to 6.2e-14 M). Sustaining 1e-2 M needs at least 48 times the largest assumed supply; temperature controls the result (Spearman rho -0.93).
+- **The idea.** Add one setting rule to the step tables: a step that needs HCN at or above 1e-3 M may not take the open ocean as its setting. Then list which routes lose a step, and whether each still closes through a concentrating setting (pond, eutectic ice, carbonate lake, vent micro-environment) already scored elsewhere in the tables.
+- **What's untested.** How many current routes quietly assume bulk sea water for HCN chemistry, and whether the cold, acidic corner (about 1 °C, pH 6) that came closest should be a named exception for ice settings.
+- **Open data.** The paper's code and Monte Carlo summary table (Online Resources 1 and 2); none needed beyond them.
+- **Current study.** The pathway map (#4/#5). Bundle with #7 (no comet cyanide) and #13 (vent copper cyanide) into one hashed rule-version bump when that line is active again.

@@ -1,22 +1,22 @@
 {
   "_about": "News page. Add new items at the top of items. verified=true only after someone opened the DOI/URL and checked who, venue, date and every number in gist/plain/tech. Fields: gist (one line), plain (a short story for anyone), tech (for specialists), borrow (what this project takes from it or tests), status (planned, running, done, or context for background items with no test of ours). url is a https://doi.org/ link. topic: one of the names in topics (add a new topic only when five or more items need it). field_now: a short summary of where the field stands (fronts with library ids from docs/library/library.json).",
   "landscape": {
-    "updated": "2026-11-19",
+    "updated": "2026-12-20",
     "method": "Counts are estimates from keyword matches in OpenAlex titles and abstracts, journal articles and reviews only, for the 12 months to the update date. A paper can match more than one direction, and the headline removes people counted twice. Distinct authors and institutions are exact up to 400 papers per direction and extrapolated from the newest 400 above that. Each direction lists its exact query so anyone can check it.",
-    "headline": "Roughly 4,100 researchers published journal papers on how life began in the past year, across these 10 directions.",
+    "headline": "Roughly 4,300 researchers published journal papers on how life began in the past year, across these 10 directions.",
     "totals": {
-      "authors": 4129,
-      "works_sum": 1075,
-      "overlap_ratio": 0.789
+      "authors": 4279,
+      "works_sum": 1114,
+      "overlap_ratio": 0.787
     },
     "directions": [
       {
         "id": "prebiotic",
         "name": "Prebiotic chemistry",
         "bet": "Find plausible reactions on the early Earth that make life's building blocks: nucleotides, amino acids, lipids.",
-        "works": 245,
-        "authors": 1077,
-        "institutions": 479,
+        "works": 266,
+        "authors": 1130,
+        "institutions": 493,
         "estimated": false,
         "trend": {
           "years": [
@@ -28,25 +28,25 @@
             2026
           ],
           "counts": [
-            171,
-            187,
-            202,
-            212,
-            217,
-            218
+            188,
+            205,
+            222,
+            213,
+            241,
+            263
           ],
           "partial_last": true,
           "word": "rising",
-          "growth": 0.062
+          "growth": 0.055
         },
         "query": {
           "search": "(\"prebiotic chemistry\" OR \"prebiotic synthesis\" OR \"prebiotically plausible\" OR \"prebiotic conditions\" OR \"origin of life\" OR \"origins of life\") AND (synthesis OR reaction OR nucleotide OR \"amino acid\" OR peptide OR phosphorylation)",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"prebiotic+chemistry\"+OR+\"prebiotic+synthesis\"+OR+\"prebiotically+plausible\"+OR+\"prebiotic+conditions\"+OR+\"origin+of+life\"+OR+\"origins+of+life\")+AND+(synthesis+OR+reaction+OR+nucleotide+OR+\"amino+acid\"+OR+peptide+OR+phosphorylation),type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"prebiotic+chemistry\"+OR+\"prebiotic+synthesis\"+OR+\"prebiotically+plausible\"+OR+\"prebiotic+conditions\"+OR+\"origin+of+life\"+OR+\"origins+of+life\")+AND+(synthesis+OR+reaction+OR+nucleotide+OR+\"amino+acid\"+OR+peptide+OR+phosphorylation),type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -82,9 +82,9 @@
         "id": "space",
         "name": "Organics from space",
         "bet": "Asteroid samples (Bennu, Ryugu) and meteorites show which building blocks space delivered to the young Earth.",
-        "works": 164,
-        "authors": 965,
-        "institutions": 402,
+        "works": 171,
+        "authors": 1041,
+        "institutions": 424,
         "estimated": false,
         "trend": {
           "years": [
@@ -96,25 +96,25 @@
             2026
           ],
           "counts": [
-            104,
-            118,
-            114,
+            108,
+            121,
+            117,
             123,
-            120,
-            151
+            122,
+            171
           ],
           "partial_last": true,
           "word": "steady",
-          "growth": 0.033
+          "growth": 0.026
         },
         "query": {
           "search": "(Bennu OR Ryugu OR \"carbonaceous chondrite\" OR \"carbonaceous chondrites\" OR meteorite OR meteorites OR cometary) AND (\"amino acids\" OR nucleobases OR organics OR \"organic matter\" OR prebiotic)",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(Bennu+OR+Ryugu+OR+\"carbonaceous+chondrite\"+OR+\"carbonaceous+chondrites\"+OR+meteorite+OR+meteorites+OR+cometary)+AND+(\"amino+acids\"+OR+nucleobases+OR+organics+OR+\"organic+matter\"+OR+prebiotic),type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(Bennu+OR+Ryugu+OR+\"carbonaceous+chondrite\"+OR+\"carbonaceous+chondrites\"+OR+meteorite+OR+meteorites+OR+cometary)+AND+(\"amino+acids\"+OR+nucleobases+OR+organics+OR+\"organic+matter\"+OR+prebiotic),type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -150,9 +150,9 @@
         "id": "lifeelsewhere",
         "name": "Origins and life detection beyond Earth",
         "bet": "Origin-of-life theory guides where to look for life elsewhere and how to tell it from chemistry.",
-        "works": 149,
-        "authors": 955,
-        "institutions": 385,
+        "works": 147,
+        "authors": 949,
+        "institutions": 372,
         "estimated": false,
         "trend": {
           "years": [
@@ -164,25 +164,25 @@
             2026
           ],
           "counts": [
-            62,
-            77,
-            94,
+            60,
+            80,
+            96,
             82,
-            125,
-            130
+            127,
+            145
           ],
           "partial_last": true,
           "word": "rising",
-          "growth": 0.158
+          "growth": 0.165
         },
         "query": {
           "search": "(astrobiology OR biosignature OR biosignatures OR \"life detection\" OR \"agnostic biosignature\") AND (\"origin of life\" OR \"origins of life\" OR abiogenesis OR prebiotic OR habitability)",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(astrobiology+OR+biosignature+OR+biosignatures+OR+\"life+detection\"+OR+\"agnostic+biosignature\")+AND+(\"origin+of+life\"+OR+\"origins+of+life\"+OR+abiogenesis+OR+prebiotic+OR+habitability),type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(astrobiology+OR+biosignature+OR+biosignatures+OR+\"life+detection\"+OR+\"agnostic+biosignature\")+AND+(\"origin+of+life\"+OR+\"origins+of+life\"+OR+abiogenesis+OR+prebiotic+OR+habitability),type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -222,9 +222,9 @@
         "id": "protocells",
         "name": "Protocells and compartments",
         "bet": "Early life needed a container: fatty-acid vesicles or droplets that grow, divide and keep their contents together.",
-        "works": 163,
-        "authors": 624,
-        "institutions": 261,
+        "works": 165,
+        "authors": 658,
+        "institutions": 274,
         "estimated": false,
         "trend": {
           "years": [
@@ -236,25 +236,25 @@
             2026
           ],
           "counts": [
+            109,
             102,
-            99,
-            121,
-            134,
-            134,
-            150
+            125,
+            130,
+            138,
+            163
           ],
           "partial_last": true,
           "word": "rising",
-          "growth": 0.089
+          "growth": 0.074
         },
         "query": {
           "search": "(protocell OR protocells OR coacervate OR coacervates OR \"fatty acid vesicles\" OR \"prebiotic compartments\" OR \"minimal cell\") AND (\"origin of life\" OR \"origins of life\" OR prebiotic OR protocell)",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(protocell+OR+protocells+OR+coacervate+OR+coacervates+OR+\"fatty+acid+vesicles\"+OR+\"prebiotic+compartments\"+OR+\"minimal+cell\")+AND+(\"origin+of+life\"+OR+\"origins+of+life\"+OR+prebiotic+OR+protocell),type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(protocell+OR+protocells+OR+coacervate+OR+coacervates+OR+\"fatty+acid+vesicles\"+OR+\"prebiotic+compartments\"+OR+\"minimal+cell\")+AND+(\"origin+of+life\"+OR+\"origins+of+life\"+OR+prebiotic+OR+protocell),type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -290,9 +290,9 @@
         "id": "eukaryogenesis",
         "name": "Eukaryogenesis and Asgard archaea",
         "bet": "Complex cells arose when an Asgard-like archaeon took in a bacterium; the Asgard genomes show how.",
-        "works": 78,
-        "authors": 399,
-        "institutions": 217,
+        "works": 75,
+        "authors": 393,
+        "institutions": 213,
         "estimated": false,
         "trend": {
           "years": [
@@ -304,25 +304,25 @@
             2026
           ],
           "counts": [
+            60,
+            91,
+            52,
             57,
-            88,
-            50,
-            59,
-            78,
-            66
+            77,
+            74
           ],
           "partial_last": true,
           "word": "steady",
-          "growth": 0.023
+          "growth": 0.003
         },
         "query": {
           "search": "\"Asgard archaea\" OR Asgardarchaeota OR eukaryogenesis OR \"origin of eukaryotes\" OR \"origin of the eukaryotic cell\" OR \"first eukaryotic common ancestor\" OR \"last eukaryotic common ancestor\"",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:\"Asgard+archaea\"+OR+Asgardarchaeota+OR+eukaryogenesis+OR+\"origin+of+eukaryotes\"+OR+\"origin+of+the+eukaryotic+cell\"+OR+\"first+eukaryotic+common+ancestor\"+OR+\"last+eukaryotic+common+ancestor\",type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:\"Asgard+archaea\"+OR+Asgardarchaeota+OR+eukaryogenesis+OR+\"origin+of+eukaryotes\"+OR+\"origin+of+the+eukaryotic+cell\"+OR+\"first+eukaryotic+common+ancestor\"+OR+\"last+eukaryotic+common+ancestor\",type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -358,12 +358,12 @@
         "us": ""
       },
       {
-        "id": "dating",
-        "name": "Molecular dating and the earliest record",
-        "bet": "Put dates on the tree with molecular clocks calibrated by fossils and geochemical traces of the earliest life.",
-        "works": 52,
-        "authors": 278,
-        "institutions": 187,
+        "id": "theory",
+        "name": "Theory: autocatalysis, assembly and information",
+        "bet": "General laws for how chemistry becomes life: autocatalytic networks, assembly theory, selection before genes.",
+        "works": 63,
+        "authors": 309,
+        "institutions": 171,
         "estimated": false,
         "trend": {
           "years": [
@@ -375,25 +375,93 @@
             2026
           ],
           "counts": [
+            41,
+            30,
             48,
-            51,
-            43,
-            61,
-            50,
-            44
+            33,
+            49,
+            63
           ],
           "partial_last": true,
           "word": "steady",
-          "growth": 0.026
+          "growth": 0.046
+        },
+        "query": {
+          "search": "(\"autocatalytic set\" OR \"autocatalytic sets\" OR \"autocatalytic network\" OR \"autocatalytic networks\" OR \"assembly theory\" OR \"assembly index\" OR \"chemical evolution\") AND (\"origin of life\" OR \"origins of life\" OR abiogenesis OR prebiotic)",
+          "filter": "type:article|review,primary_location.source.type:journal",
+          "window": [
+            "2025-12-21",
+            "2026-12-20"
+          ],
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"autocatalytic+set\"+OR+\"autocatalytic+sets\"+OR+\"autocatalytic+network\"+OR+\"autocatalytic+networks\"+OR+\"assembly+theory\"+OR+\"assembly+index\"+OR+\"chemical+evolution\")+AND+(\"origin+of+life\"+OR+\"origins+of+life\"+OR+abiogenesis+OR+prebiotic),type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
+        },
+        "groups": [
+          {
+            "name": "Moran Frenkel-Pinter",
+            "inst": "Hebrew University of Jerusalem"
+          },
+          {
+            "name": "Loren Dean Williams",
+            "inst": "Georgia Institute of Technology"
+          },
+          {
+            "name": "Cole Mathis",
+            "inst": "Arizona State University"
+          },
+          {
+            "name": "Ken Takai",
+            "inst": "JAMSTEC"
+          },
+          {
+            "name": "Yufen Zhao",
+            "inst": "Ningbo University"
+          }
+        ],
+        "now": "Assembly theory is under heavy fire: critics say it reduces to compression. Autocatalytic-set theory is being tied to real chemistry.",
+        "now_ids": [
+          "ozelim-2026-assembly-theory",
+          "cronin-2026-alife-assembly-theory",
+          "golnik-2026-raf-stoichiometric-autocatalysis"
+        ],
+        "us": ""
+      },
+      {
+        "id": "dating",
+        "name": "Molecular dating and the earliest record",
+        "bet": "Put dates on the tree with molecular clocks calibrated by fossils and geochemical traces of the earliest life.",
+        "works": 55,
+        "authors": 287,
+        "institutions": 167,
+        "estimated": false,
+        "trend": {
+          "years": [
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "counts": [
+            49,
+            52,
+            42,
+            59,
+            50,
+            52
+          ],
+          "partial_last": true,
+          "word": "steady",
+          "growth": 0.017
         },
         "query": {
           "search": "(\"molecular clock\" OR \"molecular dating\" OR \"divergence time\" OR microfossil OR microfossils OR stromatolite OR stromatolites OR \"earliest life\" OR \"early life\") AND (Archean OR Archaean OR Hadean OR Precambrian OR Paleoproterozoic OR \"early Earth\")",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"molecular+clock\"+OR+\"molecular+dating\"+OR+\"divergence+time\"+OR+microfossil+OR+microfossils+OR+stromatolite+OR+stromatolites+OR+\"earliest+life\"+OR+\"early+life\")+AND+(Archean+OR+Archaean+OR+Hadean+OR+Precambrian+OR+Paleoproterozoic+OR+\"early+Earth\"),type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"molecular+clock\"+OR+\"molecular+dating\"+OR+\"divergence+time\"+OR+microfossil+OR+microfossils+OR+stromatolite+OR+stromatolites+OR+\"earliest+life\"+OR+\"early+life\")+AND+(Archean+OR+Archaean+OR+Hadean+OR+Precambrian+OR+Paleoproterozoic+OR+\"early+Earth\"),type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -434,8 +502,8 @@
         "name": "Metabolism first and hydrothermal settings",
         "bet": "Life began as self-sustaining chemistry driven by energy gradients in vents or hot springs; genes came later.",
         "works": 62,
-        "authors": 276,
-        "institutions": 164,
+        "authors": 275,
+        "institutions": 157,
         "estimated": false,
         "trend": {
           "years": [
@@ -447,25 +515,25 @@
             2026
           ],
           "counts": [
-            45,
-            27,
-            36,
-            40,
-            36,
-            54
+            47,
+            29,
+            39,
+            43,
+            43,
+            60
           ],
           "partial_last": true,
           "word": "steady",
-          "growth": -0.005
+          "growth": 0.022
         },
         "query": {
           "search": "(\"hydrothermal vent\" OR \"hydrothermal vents\" OR \"alkaline vent\" OR \"hot spring\" OR \"metabolism-first\" OR protometabolism OR \"prebiotic metabolism\" OR \"geochemical\") AND (\"origin of life\" OR \"origins of life\" OR prebiotic OR abiogenesis)",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"hydrothermal+vent\"+OR+\"hydrothermal+vents\"+OR+\"alkaline+vent\"+OR+\"hot+spring\"+OR+\"metabolism-first\"+OR+protometabolism+OR+\"prebiotic+metabolism\"+OR+\"geochemical\")+AND+(\"origin+of+life\"+OR+\"origins+of+life\"+OR+prebiotic+OR+abiogenesis),type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"hydrothermal+vent\"+OR+\"hydrothermal+vents\"+OR+\"alkaline+vent\"+OR+\"hot+spring\"+OR+\"metabolism-first\"+OR+protometabolism+OR+\"prebiotic+metabolism\"+OR+\"geochemical\")+AND+(\"origin+of+life\"+OR+\"origins+of+life\"+OR+prebiotic+OR+abiogenesis),type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -498,148 +566,12 @@
         "us": ""
       },
       {
-        "id": "theory",
-        "name": "Theory: autocatalysis, assembly and information",
-        "bet": "General laws for how chemistry becomes life: autocatalytic networks, assembly theory, selection before genes.",
-        "works": 53,
-        "authors": 274,
-        "institutions": 158,
-        "estimated": false,
-        "trend": {
-          "years": [
-            2021,
-            2022,
-            2023,
-            2024,
-            2025,
-            2026
-          ],
-          "counts": [
-            39,
-            29,
-            47,
-            31,
-            47,
-            49
-          ],
-          "partial_last": true,
-          "word": "steady",
-          "growth": 0.045
-        },
-        "query": {
-          "search": "(\"autocatalytic set\" OR \"autocatalytic sets\" OR \"autocatalytic network\" OR \"autocatalytic networks\" OR \"assembly theory\" OR \"assembly index\" OR \"chemical evolution\") AND (\"origin of life\" OR \"origins of life\" OR abiogenesis OR prebiotic)",
-          "filter": "type:article|review,primary_location.source.type:journal",
-          "window": [
-            "2025-11-20",
-            "2026-11-19"
-          ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"autocatalytic+set\"+OR+\"autocatalytic+sets\"+OR+\"autocatalytic+network\"+OR+\"autocatalytic+networks\"+OR+\"assembly+theory\"+OR+\"assembly+index\"+OR+\"chemical+evolution\")+AND+(\"origin+of+life\"+OR+\"origins+of+life\"+OR+abiogenesis+OR+prebiotic),type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
-        },
-        "groups": [
-          {
-            "name": "Moran Frenkel-Pinter",
-            "inst": "Hebrew University of Jerusalem"
-          },
-          {
-            "name": "Loren Dean Williams",
-            "inst": "Georgia Institute of Technology"
-          },
-          {
-            "name": "Cole Mathis",
-            "inst": "Arizona State University"
-          },
-          {
-            "name": "Ken Takai",
-            "inst": "JAMSTEC"
-          },
-          {
-            "name": "Yufen Zhao",
-            "inst": "Ningbo University"
-          }
-        ],
-        "now": "Assembly theory is under heavy fire: critics say it reduces to compression. Autocatalytic-set theory is being tied to real chemistry.",
-        "now_ids": [
-          "ozelim-2026-assembly-theory",
-          "cronin-2026-alife-assembly-theory",
-          "golnik-2026-raf-stoichiometric-autocatalysis"
-        ],
-        "us": ""
-      },
-      {
-        "id": "rnaworld",
-        "name": "RNA world and self-copying molecules",
-        "bet": "Life started with RNA that both carried information and copied itself, before proteins and DNA.",
-        "works": 61,
-        "authors": 198,
-        "institutions": 114,
-        "estimated": false,
-        "trend": {
-          "years": [
-            2021,
-            2022,
-            2023,
-            2024,
-            2025,
-            2026
-          ],
-          "counts": [
-            55,
-            61,
-            47,
-            61,
-            54,
-            57
-          ],
-          "partial_last": true,
-          "word": "steady",
-          "growth": -0.004
-        },
-        "query": {
-          "search": "\"RNA world\" OR \"polymerase ribozyme\" OR \"nonenzymatic replication\" OR \"non-enzymatic replication\" OR \"nonenzymatic primer extension\" OR \"non-enzymatic primer extension\" OR \"nonenzymatic RNA copying\" OR \"non-enzymatic RNA copying\" OR \"ribozyme evolution\"",
-          "filter": "type:article|review,primary_location.source.type:journal",
-          "window": [
-            "2025-11-20",
-            "2026-11-19"
-          ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:\"RNA+world\"+OR+\"polymerase+ribozyme\"+OR+\"nonenzymatic+replication\"+OR+\"non-enzymatic+replication\"+OR+\"nonenzymatic+primer+extension\"+OR+\"non-enzymatic+primer+extension\"+OR+\"nonenzymatic+RNA+copying\"+OR+\"non-enzymatic+RNA+copying\"+OR+\"ribozyme+evolution\",type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
-        },
-        "groups": [
-          {
-            "name": "Jack W. Szostak",
-            "inst": "Howard Hughes Medical Institute"
-          },
-          {
-            "name": "Philipp Holliger",
-            "inst": "MRC Laboratory of Molecular Biology"
-          },
-          {
-            "name": "Gerald F. Joyce",
-            "inst": "Salk Institute"
-          },
-          {
-            "name": "Irene A. Chen",
-            "inst": "UCLA"
-          },
-          {
-            "name": "Dieter Braun",
-            "inst": "LMU Munich"
-          }
-        ],
-        "now": "A small polymerase ribozyme that can make itself and its complementary strand (2026), and more accurate polymerases, bring self-copying RNA closer.",
-        "now_ids": [
-          "gianni-2026-rna-world",
-          "horning-2026-polymerase-fidelity",
-          "essex-2026-l-nucleotides-copying"
-        ],
-        "us": "Our QT45 check found net replication far below one copy per cycle, and epistasis did not predict contacts."
-      },
-      {
         "id": "luca",
         "name": "LUCA and the deep tree of life",
         "bet": "Rebuild the last universal common ancestor from the genes all living things share, and place the root of the tree.",
         "works": 48,
-        "authors": 187,
-        "institutions": 133,
+        "authors": 201,
+        "institutions": 145,
         "estimated": false,
         "trend": {
           "years": [
@@ -651,25 +583,25 @@
             2026
           ],
           "counts": [
-            48,
-            36,
-            38,
+            51,
+            39,
             42,
-            40,
-            42
+            44,
+            44,
+            46
           ],
           "partial_last": true,
           "word": "steady",
-          "growth": -0.021
+          "growth": -0.017
         },
         "query": {
           "search": "\"last universal common ancestor\" OR \"universal common ancestor\" OR \"root of the tree of life\" OR \"deep phylogeny\" OR \"deep phylogenomics\" OR \"early evolution of life\"",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:\"last+universal+common+ancestor\"+OR+\"universal+common+ancestor\"+OR+\"root+of+the+tree+of+life\"+OR+\"deep+phylogeny\"+OR+\"deep+phylogenomics\"+OR+\"early+evolution+of+life\",type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:\"last+universal+common+ancestor\"+OR+\"universal+common+ancestor\"+OR+\"root+of+the+tree+of+life\"+OR+\"deep+phylogeny\"+OR+\"deep+phylogenomics\"+OR+\"early+evolution+of+life\",type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -700,10 +632,98 @@
           "gagnon-csuros-2026-reply"
         ],
         "us": "Our LUCA calibration study tests how far that date moves with the choice of calibrations."
+      },
+      {
+        "id": "rnaworld",
+        "name": "RNA world and self-copying molecules",
+        "bet": "Life started with RNA that both carried information and copied itself, before proteins and DNA.",
+        "works": 62,
+        "authors": 197,
+        "institutions": 117,
+        "estimated": false,
+        "trend": {
+          "years": [
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "counts": [
+            61,
+            61,
+            47,
+            58,
+            55,
+            61
+          ],
+          "partial_last": true,
+          "word": "steady",
+          "growth": -0.025
+        },
+        "query": {
+          "search": "\"RNA world\" OR \"polymerase ribozyme\" OR \"nonenzymatic replication\" OR \"non-enzymatic replication\" OR \"nonenzymatic primer extension\" OR \"non-enzymatic primer extension\" OR \"nonenzymatic RNA copying\" OR \"non-enzymatic RNA copying\" OR \"ribozyme evolution\"",
+          "filter": "type:article|review,primary_location.source.type:journal",
+          "window": [
+            "2025-12-21",
+            "2026-12-20"
+          ],
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:\"RNA+world\"+OR+\"polymerase+ribozyme\"+OR+\"nonenzymatic+replication\"+OR+\"non-enzymatic+replication\"+OR+\"nonenzymatic+primer+extension\"+OR+\"non-enzymatic+primer+extension\"+OR+\"nonenzymatic+RNA+copying\"+OR+\"non-enzymatic+RNA+copying\"+OR+\"ribozyme+evolution\",type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
+        },
+        "groups": [
+          {
+            "name": "Jack W. Szostak",
+            "inst": "Howard Hughes Medical Institute"
+          },
+          {
+            "name": "Philipp Holliger",
+            "inst": "MRC Laboratory of Molecular Biology"
+          },
+          {
+            "name": "Gerald F. Joyce",
+            "inst": "Salk Institute"
+          },
+          {
+            "name": "Irene A. Chen",
+            "inst": "UCLA"
+          },
+          {
+            "name": "Dieter Braun",
+            "inst": "LMU Munich"
+          }
+        ],
+        "now": "A small polymerase ribozyme that can make itself and its complementary strand (2026), and more accurate polymerases, bring self-copying RNA closer.",
+        "now_ids": [
+          "gianni-2026-rna-world",
+          "horning-2026-polymerase-fidelity",
+          "essex-2026-l-nucleotides-copying"
+        ],
+        "us": "Our QT45 check found net replication far below one copy per cycle, and epistasis did not predict contacts."
       }
     ]
   },
   "items": [
+    {
+      "id": "open-ocean-too-dilute-for-cyanide",
+      "section": "latest",
+      "date": "2026-12-18",
+      "kind": "Preprint",
+      "head": "Under every proposed early atmosphere, the open ocean stays far too dilute for cyanide chemistry, in 800,000 model runs (Kovács)",
+      "who": "Kovács T",
+      "venue": "Research Square",
+      "url": "https://doi.org/10.21203/rs.3.rs-12078010/v1",
+      "verified": true,
+      "gist": "Cyanide breaks down in water faster than any plausible sky can supply it, so bulk sea water never got near the concentration cyanide chemistry needs; ponds, ice and other concentrating places are left.",
+      "plain": "Many origin stories start with cyanide raining from the sky into the sea and building up there. This study asks whether that build-up could happen. It balances the cyanide arriving against the cyanide breaking down in water, and runs the sums 800,000 times over every early atmosphere that has been proposed. In no run did the open ocean get within a factor of ten of what the chemistry needs. Warm water destroys cyanide quickly, so the temperature of the sea matters more than the make-up of the air. The answer is not that life could not start on early Earth. It is that the open ocean was not the pot; small places that concentrate or dry out are more likely. It is a single-author preprint that extends older estimates.",
+      "tech": "Steady-state mass balance, [HCN]ss = (P/V)/(k_h + 1/τ_v), in one well-mixed ocean; k_h calibrated to Miyakawa et al. 2002 steady states (E_a 126 kJ/mol), not refitted from primary rate data. Four atmosphere scenarios, 200,000 Monte Carlo draws each over flux, 0-80 °C, pH 6.0-8.5, depth, vent cycling, kinetics, amino-acid yield and peptide ΔG°. No draw reached 1e-3 M HCN (maximum 6.3e-4 M); medians 3.9e-9 M (H2-rich) to 6.2e-14 M (neutral CO2-N2). The flux needed for 1e-2 M is at least 48 times the largest assumed supply. Temperature dominates (Spearman rho -0.93). A post-impact pulse reaches 2.7e-6 M. At equilibrium no specific glycine oligomer longer than about seven exists as even one molecule in the ocean. Limits: one box, no salinity or mineral effects, a calibrated rather than measured hydrolysis law, and a negative that sharpens Stribling & Miller 1987 rather than overturning it. Read in full (Research Square, CC BY).",
+      "borrow": "It gives the pathway map's step tables a clean rule: no step that needs HCN near 1e-3 M or above may use the open ocean as its setting, under any atmosphere. We will check that no scored route credits bulk sea water for cyanide oligomerisation or peptide growth. With the comet result ('comets-probably-did-not-deliver-cyanide', IDEAS #7) and vent copper cyanide ('vent-copper-makes-cyanide', IDEAS #13), it leaves local concentrating settings as the only cyanide sources to score. Step-table check, not a new sealed test (IDEAS #19).",
+      "status": "planned",
+      "topic": "Building blocks",
+      "library_ids": [
+        "kovacs-2026-dilution-problem-revisited"
+      ]
+    },
     {
       "id": "measured-stalls-lengthen-rna-copies",
       "section": "latest",

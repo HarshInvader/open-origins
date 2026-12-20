@@ -1,13 +1,13 @@
 # Open Origins paper library
 
-Generated from `library.json` on 2026-12-18. 251 papers: 167 read in full, 84 from the abstract only; 64 imported from `docs/PAPERS.csv`.
+Generated from `library.json` on 2026-12-20. 252 papers: 168 read in full, 84 from the abstract only; 64 imported from `docs/PAPERS.csv`.
 
 Relevance: **core** bears directly on a current study; **useful** feeds a step, a table or a planned test; **context** is background. Citations marked (unverified) have not been checked against the DOI record.
 
 Ideas drawn from these papers are in [IDEAS.md](IDEAS.md). The same library, searchable, is `library.html` on the project site.
 
 ## Topics
-- [Building blocks](#building-blocks) (30)
+- [Building blocks](#building-blocks) (31)
 - [From space](#from-space) (16)
 - [LUCA and the tree of life](#luca-and-the-tree-of-life) (48)
 - [RNA world](#rna-world) (74)
@@ -71,6 +71,17 @@ Gull M, Šponer JE, Cruz HA, Gallazi EJ, Smith B, McCallum SA, Rogers KL, Pasek 
 - **Key results.** (abstract only) Adenosine phosphates, adenosine phosphites, adenosyl adenosine phosphate and trace ADP formed. Total adenosine-phosphorus products reached up to 73% in warm evaporating pools and up to 60% under wet-dry cycling, favouring adenosine phosphate.
 - **Limits.** (abstract only) Product shares by regioisomer and the role of H2O2 supply on early Earth were not visible in what we opened. Hydrogen peroxide as a reagent needs its own plausible source.
 - **Ideas for us.** Chain with Baidya et al. 2026: a crustal phosphite source plus this oxidation-phosphorylation step gives a two-step phosphite route for the pond table (#5). Score whether H2O2 and urea can co-exist with the upstream nucleoside step without purification.
+
+### The dilution problem revisited: steady-state limits on prebiotic synthesis in the Hadean open ocean across early-atmosphere composition scenarios
+
+Kovács T (2026). *Research Square*. [doi:10.21203/rs.3.rs-12078010/v1](https://doi.org/10.21203/rs.3.rs-12078010/v1). `kovacs-2026-dilution-problem-revisited` · useful · full text · in news · touches #4, #5, #17, #20
+
+- **Question.** Could the Hadean open ocean, under any proposed early atmosphere, hold HCN, amino acids and peptides at the concentrations prebiotic synthesis needs?
+- **Tried.** A steady-state mass balance in which atmospheric HCN rainout is balanced by hydrolysis and by hydrothermal cycling of the whole ocean, with every assumption set to favour accumulation.
+- **Method and data.** One well-mixed ocean reservoir. Four atmosphere scenarios (A: H2-rich; B: CH4-CO2; C: weakly reducing; D: neutral CO2-N2) set the HCN flux, sampled log-uniformly (A 20-200, D 1e-4 to 1e-2 nmol cm-2 yr-1). Hydrolysis rate calibrated to earlier published steady states (Miyakawa et al. 2002), not refitted from primary rate data. Monte Carlo over flux, temperature 0-80 °C, pH 6.0-8.5, depth 2.0-4.5 km, vent cycling 1-50 Myr, kinetics, amino-acid yield 0.01-0.1 and peptide ΔG° 12-20 kJ/mol; 200,000 draws per scenario. Equilibrium peptide abundance from glycylglycine thermodynamics. A two-box time-dependent run for a post-impact reducing pulse. Python code and the Monte Carlo summary table are supplementary files.
+- **Key results.** In none of 800,000 draws did bulk-ocean HCN reach 1e-2 M (the oligomerisation threshold) or 1e-3 M; the highest was 6.3e-4 M (scenario A, 1 °C, pH 6.1). Medians ran from 3.9e-9 M (A) to 6.2e-14 M (D). Holding 1e-2 M needs at least 9.6e3 nmol cm-2 yr-1 even in the most favourable ocean, 48 times the top of scenario A. Temperature dominates (Spearman rho -0.93), then pH (-0.30) and flux (0.16). A 1 or 10 Myr post-impact pulse plateaus at 2.7e-6 M HCN. At equilibrium the longest glycine homo-oligomer present as at least one molecule in the whole ocean is a 7-mer; median n_max 6 (A, B), 5 (C), 4 (D).
+- **Limits.** Preprint, single author, not peer reviewed. One well-mixed box: no surface microlayer, coastal or regional structure. Hydrolysis kinetics calibrated to two earlier model papers, not to primary rate data (a factor-ten error moves all HCN values about tenfold). Salinity, ion effects and mineral catalysis not modelled. It tests only concentration-dependent steps in the bulk ocean and says nothing about ponds, ice, vents or surfaces. The core result extends single-point estimates going back to Stribling & Miller 1987, so it sharpens rather than overturns the field's view. The author reports using Claude for code, figures and drafting.
+- **Ideas for us.** A ready constraint for the pathway map step tables: any route step that needs HCN at or above about 1e-3 M cannot take the open ocean as its setting, under any atmosphere. Check that no route in the tables credits bulk sea water for HCN oligomerisation or peptide growth; together with Anslow et al. (comets, IDEAS #7) and Yang et al. (vent copper cyanide, IDEAS #13) it narrows cyanide supply to local, concentrating settings. See IDEAS #19.
 
 ### Prebiotically Plausible Synthesis of N-Cyanoimidazole for Phosphate Activation and Templated RNA Ligation
 

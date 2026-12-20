@@ -728,7 +728,31 @@ def measured_stalls(seed):
     return im
 
 
+def dilute_ocean(seed):
+    """A wide open sea with a few cyanide marks scattered far apart, paler as they sink; on the shore, a small
+    pond crowded with the same marks. One teal accent runs from the rain to the pond."""
+    im, d, rng = base(seed, water=0.36, rock=0.8)
+    top = int(H * 0.36)
+    d.polygon([(1160, top + 4), (1240, top - 90), (1700, top - 104), (1800, top - 96), (1800, top + 4)], fill=BB, outline=INK, width=5)  # shore
+    d.ellipse((1320, top - 150, 1700, top - 40), fill=SEA, outline=INK, width=5)  # the pond
+    for _ in range(22):  # crowded marks in the pond
+        x, y = rng.uniform(1380, 1620), rng.uniform(top - 122, top - 68)
+        d.line([(x - 9, y), (x + 9, y)], fill=INK, width=4)
+        circ(d, x + 12, y, 4, fill=RUST, outline=RUST, width=1)
+    for k in range(7):  # a few marks far apart in the sea, paler as they sink
+        x, y = 140 + k * 160 + rng.uniform(-30, 30), top + 70 + rng.uniform(0, 380)
+        col = INK if y < top + 200 else LINE
+        d.line([(x - 9, y), (x + 9, y)], fill=col, width=4)
+        circ(d, x + 12, y, 4, fill=RUST if col == INK else LINE, outline=RUST if col == INK else LINE, width=1)
+    for i in range(9):  # rain falling on the sea
+        x = 300 + i * 110
+        d.line([(x, 120), (x - 30, 240)], fill=LINE, width=3)
+    accent(d, [(1180, 110), (1360, 170), (1500, top - 160)])
+    return im
+
+
 DRAW = {
+    "open-ocean-too-dilute-for-cyanide": dilute_ocean,
     "measured-stalls-lengthen-rna-copies": measured_stalls,
     "rna-copying-could-sort-handedness": handed_sorting,
     "bennu-holds-abiotic-phosphoesters": bennu_crust,
