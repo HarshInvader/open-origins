@@ -1,6 +1,6 @@
 # Open Origins paper library
 
-Generated from `library.json` on 2026-12-20. 252 papers: 168 read in full, 84 from the abstract only; 64 imported from `docs/PAPERS.csv`.
+Generated from `library.json` on 2026-12-22. 253 papers: 169 read in full, 84 from the abstract only; 64 imported from `docs/PAPERS.csv`.
 
 Relevance: **core** bears directly on a current study; **useful** feeds a step, a table or a planned test; **context** is background. Citations marked (unverified) have not been checked against the DOI record.
 
@@ -11,7 +11,7 @@ Ideas drawn from these papers are in [IDEAS.md](IDEAS.md). The same library, sea
 - [From space](#from-space) (16)
 - [LUCA and the tree of life](#luca-and-the-tree-of-life) (48)
 - [RNA world](#rna-world) (74)
-- [Telling life apart](#telling-life-apart) (29)
+- [Telling life apart](#telling-life-apart) (30)
 - [Vents and first cells](#vents-and-first-cells) (54)
 
 ## Papers that bear on a current study's plan
@@ -1860,6 +1860,17 @@ Gillet de Chalonge L, Field K, Dignam R, Coutant M, Loron C, van Zuilen MA, Jord
 - **Key results.** Spheres, filaments and lenticular shapes resembling purported microfossils in Archaean cherts; FTIR signatures overlap across protocells, microbes and geological microstructures; the R3/2 index classifies eight different protocell systems as bacterial, archaeal or eukaryotic.
 - **Limits.** (abstract only) Preprint; which organics, how many replicates and how close the matches are were not read.
 - **Ideas for us.** A cautionary abiotic control for any 'telling life apart' metric: a classifier trained on biology (like R3/2, or an MA threshold) can confidently label abiotic material. Supports adding abiotic positive-looking controls to #22.
+
+### Comparing the Standards of Evidence for Recent Life Detection Claims
+
+Haqq-Misra J (2026). *arXiv (astro-ph.IM)*. [doi:10.48550/arXiv.2612.31440](https://doi.org/10.48550/arXiv.2612.31440). `haqq-misra-2026-standards-of-evidence-claims` · useful · full text · touches #7, #22
+
+- **Question.** Do the five 'standards of evidence' questions (Meadows et al. 2022) tell apart life-detection claims that have been refuted, that can still be tested, and that are stranded?
+- **Tried.** Read the five questions as attempts at refutation (Popper) and apply them to eleven biosignature and technosignature claims from 1906 to 2024, then revise the questions so they track how claims get resolved.
+- **Method and data.** Qualitative case review of eleven claims: Mars canals, Viking Labeled Release, the Wow! signal, ALH 84001 microfossils, 1I/'Oumuamua, phosphine on Venus, BLC-1, photographic-plate transients, DMS on K2-18 b, Dyson sphere candidates and spider pulsars. Each is scored yes/no/unsure on the five questions and then on a revised set.
+- **Key results.** None of the eleven claims has ruled out abiotic sources or been supported by independent lines of evidence. Three were refuted (Mars canals, BLC-1, several Dyson sphere candidates), each because the signal was inauthentic or misidentified, not by testing the life hypothesis. Five remain testable and three are stranded (Wow!, ALH 84001, 'Oumuamua). Claims with identical answers to the original questions had different outcomes. The original Q4 ('would life produce this?') was 'unsure' for six of eleven. Revised questions: Q3' which abiotic sources have been proposed and has each been tested and excluded; Q4' what observation would make you withdraw the claim, and can it be done; Q5' has the life hypothesis made a prediction that could have failed, and did it hold. Q4' and Q5' separate the refuted, testable and stranded claims in all eleven cases.
+- **Limits.** Single-author perspective; the yes/no/unsure scores are the author's judgement, with no second rater. Eleven cases chosen by the author. It concerns remote and historical claims, not laboratory molecular signatures.
+- **Ideas for us.** A checklist for any 'biotic vs abiotic' claim we make in #22 (and the assembly-index work in #7): list every proposed abiotic source and whether we tested it (Q3'), and state before running what result would make us withdraw the claim (Q4'). That is the same discipline as our sealed kill tests, applied to the write-up. Pairs with Sneed et al. 2026 and Cleaves et al. 2023 in this topic.
 
 ### Quantifying Directedness in Chemical Reaction Networks Using Assembly Theory
 
