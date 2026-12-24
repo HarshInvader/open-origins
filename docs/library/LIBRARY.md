@@ -1,6 +1,6 @@
 # Open Origins paper library
 
-Generated from `library.json` on 2026-12-22. 253 papers: 169 read in full, 84 from the abstract only; 64 imported from `docs/PAPERS.csv`.
+Generated from `library.json` on 2026-12-24. 256 papers: 170 read in full, 86 from the abstract only; 64 imported from `docs/PAPERS.csv`.
 
 Relevance: **core** bears directly on a current study; **useful** feeds a step, a table or a planned test; **context** is background. Citations marked (unverified) have not been checked against the DOI record.
 
@@ -9,9 +9,9 @@ Ideas drawn from these papers are in [IDEAS.md](IDEAS.md). The same library, sea
 ## Topics
 - [Building blocks](#building-blocks) (31)
 - [From space](#from-space) (16)
-- [LUCA and the tree of life](#luca-and-the-tree-of-life) (48)
+- [LUCA and the tree of life](#luca-and-the-tree-of-life) (49)
 - [RNA world](#rna-world) (74)
-- [Telling life apart](#telling-life-apart) (30)
+- [Telling life apart](#telling-life-apart) (32)
 - [Vents and first cells](#vents-and-first-cells) (54)
 
 ## Papers that bear on a current study's plan
@@ -663,6 +663,17 @@ Mrnjavac N, Hoffmann NK, Schlikker ML, Burmeister M, Schwander L, García Garcí
 - **Key results.** 166 core-metabolism enzymes trace to LUCA; 89 arose on the lineage to LBCA and 38 on the lineage to LACA; 37 too sparse to assign. LUCA ribosome had 33 proteins, with 29 and 21 added on the archaeal and bacterial lineages. Nucleotide synthesis enzymatically complete in LUCA; amino acid and cofactor synthesis incomplete. Five reactions catalysed by unrelated enzymes in bacteria and archaea (e.g. alanine dehydrogenase). Ni0 with 200 mM phosphite and 100 mM AMP gave 6.74 uM ADP after 96 h at 50 C.
 - **Limits.** LUCA calls rely on a presence-in-both-domains rule with no model of transfer or loss, so early inter-domain transfer can create false LUCA calls and deep loss can create false absences. Results depend on clustering thresholds and a 953-genome sample. Phosphite concentrations exceed those measured in serpentinized rocks (authors note this).
 - **Ideas for us.** #32: their rule (>= 50% of genomes in >= 4 higher taxa in each domain) is a pure occupancy classifier. Run it on our simulated genomes as a baseline beside AleRax root PP, to measure its false-positive rate under transfer. #28 and #23: their 166 LUCA enzymes and reaction assignments (repository doi 10.25838/d5p-91) are an independent enzyme-age labelling to test against metabolic strata and Rhea network seeds.
+
+### The primary conundrum in the origin of life: metabolism versus replication
+
+Nanda V, Falkowski P (2026). *Journal of the Royal Society Interface 23(245): 20260249*. [doi:10.1098/rsif.2026.0249](https://doi.org/10.1098/rsif.2026.0249). `nanda-falkowski-2026-metabolism-vs-replication` · useful · full text · touches U5, #32
+
+- **Question.** Did metabolism and replication arise separately, one first, or together from a shared chemistry?
+- **Tried.** Co-emergence: 'molecular fossils' in modern proteins (peptide nests, shared folds, Fe-S cofactors in genome machinery, redox control of gene expression) point to one chemical root for energy transduction and information processing.
+- **Method and data.** Perspective built on published structural and evolutionary analyses: cationic and anionic nests (backbone amides facing phosphate or Fe-S clusters), the P-loop/Walker-A motif and a proposed beta-alpha-beta phosphate-binding precursor of P-loop NTPases and Rossmann folds, the ferredoxin fold, Fe-S enzymes in RNA modification, DNA repair and translation (e.g. MiaB), and redox-sensitive regulation.
+- **Key results.** No new data. The argument rests on four levels of continuity: chemical (short nest peptides bind both phosphate and Fe-S clusters), topological (shared folds hold nucleotide cofactors and metal centres), functional (Fe-S clusters in core genome-maintenance enzymes) and regulatory (gene expression coupled to redox state). The authors say no minimal nest peptide has yet shown catalysis, and the proposed common ancestor of ferredoxin and Rossmann folds has not been shown experimentally.
+- **Limits.** A perspective, not a test. Present-day proteins are read as fossils, so the argument depends on inferences of deep homology that are themselves debated; convergence could produce the same motifs.
+- **Ideas for us.** A rival to a strict metabolism-first reading of U5 (Goldford 2024, metal enzymes early): if metal-centred and nucleotide-binding functions co-emerged in shared folds, an early-step enrichment of metal enzymes should also show nucleotide-cofactor enrichment at the same steps. That is a second prediction U5 could seal alongside its own, if U5 is reopened. For #32, it is a reminder that Fe-S and nucleotide cofactors in reconstructed LUCA sets are not independent features.
 
 ### The last bacterial common ancestor encoded the components of a functionally complete flagellum
 
@@ -2081,6 +2092,17 @@ Davila A, Hoehler T, Shkolyar S, Nuevo M, Rogers K, Barge LM, Bouquet A, Buffo J
 - **Limits.** (abstract only) Consensus report, no new data.
 - **Ideas for us.** Supports framing #7/#22 as 'what does the abiotic background look like' rather than 'is there a threshold'.
 
+### Chirality as a signature of life and its origins beyond Earth
+
+Ernst AL, Merzougui A, Sajan JK, Banreti A, Leseigneur G, Knak Jensen SJ, Finster K, Meierhenrich UJ (2026). *FEBS Letters*. [doi:10.1002/1873-3468.70529](https://doi.org/10.1002/1873-3468.70529). `ernst-2026-chirality-biosignature-review` · context · abstract only · touches #22
+
+- **Question.** When is chirality a usable biosignature, and when is it not?
+- **Tried.** Evaluate enantiomeric excess as a biosignature for four compound classes: amino acids, sugars, chiral hydrocarbons and chloroalkanes.
+- **Method and data.** Review for mission design.
+- **Key results.** (abstract only) Large enantiomeric excess or homochirality may indicate biology and a racemic mixture argues against it, but chiral signatures depend on geological context, contamination bias and molecular robustness and cannot be read in isolation.
+- **Limits.** Abstract only (Wiley returned 403; not open access in Europe PMC). A review; no new data.
+- **Ideas for us.** Context for the homochirality entries under #4 and for #22: chirality joins assembly index as a signature whose abiotic false-positive routes (meteoritic excesses, contamination) must be listed before any claim.
+
 ### Abiogenesis on Different Star Types: A Photochemical Dissipative Structuring Perspective
 
 Ledesma A, Michaelian K (2026). *The Planetary Science Journal*. [doi:10.3847/psj/aec394](https://doi.org/10.3847/psj/aec394). `ledesma-michaelian-2026-abiogenesis-star-types` · context · full text
@@ -2113,6 +2135,17 @@ Ohshiro T, Komoto Y, Takaai T, Yoshida T, Washio T, Ramírez-Colón JL, Mclain H
 - **Key results.** Individual enantiomers distinguished with over 80% accuracy; a blind test of 39 amino acids identified identity and chirality with over 50% accuracy; four-amino-acid mixtures quantified with over 66% accuracy. Detection limit 0.03 nM for tryptophan. High-confidence target events were 49.7% of events for Murchison, 28.3% and 25.4% for the desert sites and 6.8% for the blank. In Murchison, glycine was 47.9% of the six-amino-acid panel, alanine 16.9%. D/L ratios matched LC-MS only for some amino acids and samples.
 - **Limits.** Accuracy is modest for a biosignature claim, and agreement with LC-MS is analyte- and sample-dependent. A large share of events in low-abundance samples are background. Only an 11-species panel was targeted.
 - **Ideas for us.** Context for any future 'telling life apart' test: per-event accuracy (over 50% in the blind test, over 80% for single enantiomer pairs) sets how many molecules are needed before an enantiomeric excess can be called, which we could compute as a simple power calculation.
+
+### A new framework for biosignature qualifiers
+
+Riekeles M, Dannenmann M, Heinz J, Vilović I, de Vera J, Klenner F (2026). *Communications Earth & Environment (Perspective)*. [doi:10.1038/s43247-026-04283-4](https://doi.org/10.1038/s43247-026-04283-4). `riekeles-2026-biosignature-qualifiers` · context · abstract only · touches #7, #22
+
+- **Question.** What do the qualifiers 'agnostic', 'specific', 'terrestrial', 'non-terrestrial' and 'universal' mean when applied to biosignatures, and how do they relate?
+- **Tried.** Treat agnosticism as a graded, ordinal property along branching abstraction pathways rather than a yes/no label.
+- **Method and data.** Conceptual perspective in two parts: (A) the meaning of and relations between qualifiers; (B) six primary biosignature categories (energy-content complexity, building-block complexity, compartmentalization complexity, generational information transfer, functional activity, thermodynamic disequilibrium) arranged from specific realisations to abstract principles.
+- **Key results.** (abstract only) No data. Proposes the six categories and a graded scale of agnosticism within each pathway.
+- **Limits.** Abstract only: nature.com returned 502 to our requests; metadata and CC BY licence confirmed through Crossref. A terminology framework; it gives no test.
+- **Ideas for us.** Terminology for #22 and #7: assembly index sits under 'building-block complexity', and any claim we make about it should say how agnostic it is on this scale rather than calling it agnostic outright.
 
 ### Ultraviolet-driven Atmospheric Degeneracies Challenge Conventional Biosignature Frameworks for Terrestrial Planets with Ultracool M Dwarf Hosts: an Archean-analog TRAPPIST-1 e Case Study
 

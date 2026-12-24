@@ -194,3 +194,13 @@ Ranked by how much each one would tell us per unit of work, and by whether it be
 - **What's untested.** How many current routes quietly assume bulk sea water for HCN chemistry, and whether the cold, acidic corner (about 1 °C, pH 6) that came closest should be a named exception for ice settings.
 - **Open data.** The paper's code and Monte Carlo summary table (Online Resources 1 and 2); none needed beyond them.
 - **Current study.** The pathway map (#4/#5). Bundle with #7 (no comet cyanide) and #13 (vent copper cyanide) into one hashed rule-version bump when that line is active again.
+
+## Added 2026-12-24 (paper watch)
+
+### 20. A co-emergence rival for U5: do nucleotide cofactors rise at the same early steps as metal enzymes? (bears on U5 and #32)
+
+- **Source.** Nanda & Falkowski 2026, J R Soc Interface, doi:10.1098/rsif.2026.0249 (full text; perspective). They argue that metabolism and replication co-emerged from shared chemistry: nest peptides that bind both phosphate and Fe-S clusters, and folds (P-loop, Rossmann, ferredoxin) that hold nucleotide cofactors and metal centres together.
+- **The idea.** If U5 (Goldford 2024: metal enzymes enriched early, within-pathway permutation) is reopened, seal a second prediction beside it. Metabolism-first predicts metal-enzyme enrichment at early expansion steps without a matching rise in nucleotide-cofactor use. Co-emergence predicts both rise at the same steps. The two readings then predict different outcomes on the same table.
+- **What's untested.** Whether early-step metal enrichment, if real, is separable from nucleotide-cofactor enrichment at reaction level.
+- **Open data.** The same KEGG/network-expansion tables U5 would use, annotated for nucleotide-derived cofactors (NAD(P), FAD, CoA, ATP). U5 still needs a legal full text of Goldford 2024 before sealing.
+- **Current study.** None running; U5 is ranked but blocked on that full text.

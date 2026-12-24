@@ -1,6 +1,6 @@
 {
  "_about": "Open Origins paper library. Built 2026-11-19 from the paperwatch sweep and docs/PAPERS.csv (imported: true). read_depth full = full text read; abstract = abstract only. verified = authors, venue and date confirmed against the DOI record. Every number in key_results comes from what was opened. Rendered to LIBRARY.md and site/dist/library.html.",
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "papers": [
   {
    "kind": "Paper",
@@ -7351,6 +7351,95 @@
    "limits": "Single-author perspective; the yes/no/unsure scores are the author's judgement, with no second rater. Eleven cases chosen by the author. It concerns remote and historical claims, not laboratory molecular signatures.",
    "ideas_for_us": "A checklist for any 'biotic vs abiotic' claim we make in #22 (and the assembly-index work in #7): list every proposed abiotic source and whether we tested it (Q3'), and state before running what result would make us withdraw the claim (Q4'). That is the same discipline as our sealed kill tests, applied to the write-up. Pairs with Sneed et al. 2026 and Cleaves et al. 2023 in this topic.",
    "source_opened": "full text (arxiv.org HTML, CC BY 4.0)"
+  },
+  {
+   "kind": "Review",
+   "in_news": false,
+   "verified": true,
+   "changes_plan": "",
+   "imported": false,
+   "added": "2026-12-24",
+   "touches": [
+    "U5",
+    "#32"
+   ],
+   "url": "https://doi.org/10.1098/rsif.2026.0249",
+   "id": "nanda-falkowski-2026-metabolism-vs-replication",
+   "relevance": "useful",
+   "topic": "LUCA and the tree of life",
+   "title": "The primary conundrum in the origin of life: metabolism versus replication",
+   "authors": "Nanda V, Falkowski P",
+   "year": 2026,
+   "venue": "Journal of the Royal Society Interface 23(245): 20260249",
+   "doi": "10.1098/rsif.2026.0249",
+   "date": "2026-12-01",
+   "read_depth": "full",
+   "question": "Did metabolism and replication arise separately, one first, or together from a shared chemistry?",
+   "tried": "Co-emergence: 'molecular fossils' in modern proteins (peptide nests, shared folds, Fe-S cofactors in genome machinery, redox control of gene expression) point to one chemical root for energy transduction and information processing.",
+   "method_data": "Perspective built on published structural and evolutionary analyses: cationic and anionic nests (backbone amides facing phosphate or Fe-S clusters), the P-loop/Walker-A motif and a proposed beta-alpha-beta phosphate-binding precursor of P-loop NTPases and Rossmann folds, the ferredoxin fold, Fe-S enzymes in RNA modification, DNA repair and translation (e.g. MiaB), and redox-sensitive regulation.",
+   "key_results": "No new data. The argument rests on four levels of continuity: chemical (short nest peptides bind both phosphate and Fe-S clusters), topological (shared folds hold nucleotide cofactors and metal centres), functional (Fe-S clusters in core genome-maintenance enzymes) and regulatory (gene expression coupled to redox state). The authors say no minimal nest peptide has yet shown catalysis, and the proposed common ancestor of ferredoxin and Rossmann folds has not been shown experimentally.",
+   "limits": "A perspective, not a test. Present-day proteins are read as fossils, so the argument depends on inferences of deep homology that are themselves debated; convergence could produce the same motifs.",
+   "ideas_for_us": "A rival to a strict metabolism-first reading of U5 (Goldford 2024, metal enzymes early): if metal-centred and nucleotide-binding functions co-emerged in shared folds, an early-step enrichment of metal enzymes should also show nucleotide-cofactor enrichment at the same steps. That is a second prediction U5 could seal alongside its own, if U5 is reopened. For #32, it is a reminder that Fe-S and nucleotide cofactors in reconstructed LUCA sets are not independent features.",
+   "source_opened": "full text (Europe PMC, PMC13895873, CC BY)"
+  },
+  {
+   "kind": "Paper",
+   "in_news": false,
+   "verified": true,
+   "changes_plan": "",
+   "imported": false,
+   "added": "2026-12-24",
+   "touches": [
+    "#7",
+    "#22"
+   ],
+   "url": "https://doi.org/10.1038/s43247-026-04283-4",
+   "id": "riekeles-2026-biosignature-qualifiers",
+   "relevance": "context",
+   "topic": "Telling life apart",
+   "title": "A new framework for biosignature qualifiers",
+   "authors": "Riekeles M, Dannenmann M, Heinz J, Vilović I, de Vera J, Klenner F",
+   "year": 2026,
+   "venue": "Communications Earth & Environment (Perspective)",
+   "doi": "10.1038/s43247-026-04283-4",
+   "date": "2026-12-22",
+   "read_depth": "abstract",
+   "question": "What do the qualifiers 'agnostic', 'specific', 'terrestrial', 'non-terrestrial' and 'universal' mean when applied to biosignatures, and how do they relate?",
+   "tried": "Treat agnosticism as a graded, ordinal property along branching abstraction pathways rather than a yes/no label.",
+   "method_data": "Conceptual perspective in two parts: (A) the meaning of and relations between qualifiers; (B) six primary biosignature categories (energy-content complexity, building-block complexity, compartmentalization complexity, generational information transfer, functional activity, thermodynamic disequilibrium) arranged from specific realisations to abstract principles.",
+   "key_results": "(abstract only) No data. Proposes the six categories and a graded scale of agnosticism within each pathway.",
+   "limits": "Abstract only: nature.com returned 502 to our requests; metadata and CC BY licence confirmed through Crossref. A terminology framework; it gives no test.",
+   "ideas_for_us": "Terminology for #22 and #7: assembly index sits under 'building-block complexity', and any claim we make about it should say how agnostic it is on this scale rather than calling it agnostic outright.",
+   "source_opened": "Crossref record and abstract (nature.com returned 502)"
+  },
+  {
+   "kind": "Review",
+   "in_news": false,
+   "verified": true,
+   "changes_plan": "",
+   "imported": false,
+   "added": "2026-12-24",
+   "touches": [
+    "#22"
+   ],
+   "url": "https://doi.org/10.1002/1873-3468.70529",
+   "id": "ernst-2026-chirality-biosignature-review",
+   "relevance": "context",
+   "topic": "Telling life apart",
+   "title": "Chirality as a signature of life and its origins beyond Earth",
+   "authors": "Ernst AL, Merzougui A, Sajan JK, Banreti A, Leseigneur G, Knak Jensen SJ, Finster K, Meierhenrich UJ",
+   "year": 2026,
+   "venue": "FEBS Letters",
+   "doi": "10.1002/1873-3468.70529",
+   "date": "2026-12-22",
+   "read_depth": "abstract",
+   "question": "When is chirality a usable biosignature, and when is it not?",
+   "tried": "Evaluate enantiomeric excess as a biosignature for four compound classes: amino acids, sugars, chiral hydrocarbons and chloroalkanes.",
+   "method_data": "Review for mission design.",
+   "key_results": "(abstract only) Large enantiomeric excess or homochirality may indicate biology and a racemic mixture argues against it, but chiral signatures depend on geological context, contamination bias and molecular robustness and cannot be read in isolation.",
+   "limits": "Abstract only (Wiley returned 403; not open access in Europe PMC). A review; no new data.",
+   "ideas_for_us": "Context for the homochirality entries under #4 and for #22: chirality joins assembly index as a signature whose abiotic false-positive routes (meteoritic excesses, contamination) must be listed before any claim.",
+   "source_opened": "Europe PMC abstract (Wiley returned 403)"
   }
  ]
 }
