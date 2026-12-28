@@ -1,6 +1,6 @@
 # Open Origins paper library
 
-Generated from `library.json` on 2026-12-24. 256 papers: 170 read in full, 86 from the abstract only; 64 imported from `docs/PAPERS.csv`.
+Generated from `library.json` on 2026-12-28. 257 papers: 171 read in full, 86 from the abstract only; 64 imported from `docs/PAPERS.csv`.
 
 Relevance: **core** bears directly on a current study; **useful** feeds a step, a table or a planned test; **context** is background. Citations marked (unverified) have not been checked against the DOI record.
 
@@ -11,7 +11,7 @@ Ideas drawn from these papers are in [IDEAS.md](IDEAS.md). The same library, sea
 - [From space](#from-space) (16)
 - [LUCA and the tree of life](#luca-and-the-tree-of-life) (49)
 - [RNA world](#rna-world) (74)
-- [Telling life apart](#telling-life-apart) (32)
+- [Telling life apart](#telling-life-apart) (33)
 - [Vents and first cells](#vents-and-first-cells) (54)
 
 ## Papers that bear on a current study's plan
@@ -2113,6 +2113,17 @@ Ledesma A, Michaelian K (2026). *The Planetary Science Journal*. [doi:10.3847/ps
 - **Key results.** At k = 1e-6 per second (half-life 8 days), F, G and K stars give the highest stationary concentrations of fundamental molecules, with rise times of weeks to months. Quiescent M stars give about 1e-7 of the G-star concentration and need years; flaring M stars about 1e-6. O stars give about 1e-6 of G and B stars more than five orders of magnitude less; A stars about two orders less. The authors conclude Earth-like carbon life is likely only around F, G and high-mass K stars, intelligent life only around G stars.
 - **Limits.** Conditional on the dissipation theory being right; black-body spectra rather than real stellar spectra; one atmosphere type, and the authors note any atmosphere that blocks soft UV-C would stop the mechanism. No observation tests it.
 - **Ideas for us.** Context only. It is a habitability ranking that follows from one origin theory, not evidence for it. Useful as a contrast with Sneed et al. 2026 (stellar UV uncertainty breaks biosignature readings): both make the UV input a first-order assumption for any claim about life around M dwarfs.
+
+### A forward-modelling method for estimating biosignature gas detectability in JWST transmission spectra
+
+Lobodenko M, Cockell CS (2026). *Odesa Astronomical Publications 39:157-161*. [doi:10.18524/1810-4215.2026.39.374580](https://doi.org/10.18524/1810-4215.2026.39.374580). `lobodenko-cockell-2026-jwst-detectability` · context · full text · touches #22
+
+- **Question.** What is the lowest concentration of a candidate biosignature gas that an existing JWST transmission spectrum could reveal at 3 sigma?
+- **Tried.** A fast forward-modelling check to run before a full retrieval: inject the gas into a base atmosphere taken from published constraints and ask when the spectrum with the gas differs from the one without it by 3 sigma, using the real JWST error bars.
+- **Method and data.** TauREx 3 radiative transfer (ExoMolOP cross-sections, HITRAN CIA, Rayleigh), fixed Guillot temperature profile, constant mixing ratios. Gas grid 1e-6 to 1e-1 (20 log steps). Matched-filter SNR summed over a fixed band window per gas, against the JWST NIRSpec spectrum of LHS 475b (2.7-5.2 um, 168 bins) from the NASA Exoplanet Archive. Three grey-cloud scenarios: deep clouds (0.1 bar), Venus-like deck (1 mbar), Titan-like haze (0.01 mbar). Two pipeline checks: opacity-inclusion and cloud-invariance.
+- **Key results.** On LHS 475b with a pure-CO2 base atmosphere, only CH3Cl reaches 3 sigma below 10%: about 61 ppm with deep clouds and about 1700 ppm (1683 ppm) with the Venus-like deck, a factor of about 30; the haze at 0.01 mbar suppresses all four gases. NH3, PH3 and N2O are not detectable in any scenario. PH3 and N2O windows sit under the 4.3 um CO2 band; the NH3 window is only partly covered. Reduced chi-square of the base model changes only between 1.9 and 2.1 across cloud-top pressures, so the data cannot pick the scenario. A silent bug (CO2 opacity file labelled 'CO2-626', so CO2 absorption was dropped without an error) had made PH3 and N2O thresholds too low in early sub-Neptune runs; all runs were repeated.
+- **Limits.** Worked example on one planet only; the K2-18 b and TOI-270 d results and full retrievals are 'in preparation'. Fixed temperature profile, grey uniform clouds, coarse grid (uncertain by up to one grid step), fixed band windows, no photochemistry. Comparing against a known reference spectrum is optimistic, so thresholds are lower limits on what a retrieval needs. Small regional journal.
+- **Ideas for us.** Two habits worth copying for #22 claims. (1) Before arguing that a signal is biotic, ask what amount of the marker the data could have shown at all (a detectability floor). (2) The 'silently missing opacity' check generalises: for any pipeline we run, remove each input and confirm the output changes. No study of ours uses exoplanet spectra, so no test is proposed.
 
 ### A Note on "Assembly Theory: Optimal Joint Assembly Spaces and Assembly Space Energy"
 
