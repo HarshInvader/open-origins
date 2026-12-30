@@ -1,6 +1,6 @@
 # Open Origins paper library
 
-Generated from `library.json` on 2026-12-28. 257 papers: 171 read in full, 86 from the abstract only; 64 imported from `docs/PAPERS.csv`.
+Generated from `library.json` on 2026-12-30. 258 papers: 172 read in full, 86 from the abstract only; 64 imported from `docs/PAPERS.csv`.
 
 Relevance: **core** bears directly on a current study; **useful** feeds a step, a table or a planned test; **context** is background. Citations marked (unverified) have not been checked against the DOI record.
 
@@ -12,7 +12,7 @@ Ideas drawn from these papers are in [IDEAS.md](IDEAS.md). The same library, sea
 - [LUCA and the tree of life](#luca-and-the-tree-of-life) (49)
 - [RNA world](#rna-world) (74)
 - [Telling life apart](#telling-life-apart) (33)
-- [Vents and first cells](#vents-and-first-cells) (54)
+- [Vents and first cells](#vents-and-first-cells) (55)
 
 ## Papers that bear on a current study's plan
 
@@ -2712,6 +2712,17 @@ Martin WF, Hoffmann NK, Schlikker ML (2026). *Trends in Microbiology*. [doi:10.1
 - **Key results.** Native metals in the lab fix CO2, replace hydrogenases, the acetyl-CoA pathway to pyruvate, Krebs cycle steps, amino acid syntheses, NADH and ferredoxin; Pd0 with phosphite phosphorylates organics. Free energy of hydrolysis cited as -43 kJ/mol for acetyl phosphate vs -31 kJ/mol for ADP to AMP. Redox potentials cited: H2 -414 mV (about -800 mV at pH 10), Fe0 -470 mV, Ni0 -260 mV, phosphite -690 mV.
 - **Limits.** Review by the main proponents; the authors argue these reactions need no gradient, which sidesteps but does not answer Tutolo's critique of vent gradients.
 - **Ideas for us.** For #28 (strata vs metal catalysis, negative): the review's list of metal-replaceable reactions could be cross-checked against our metal-catalysis labels. For #4/#5: native-metal steps are candidates for vent steps that survive the Tutolo variant.
+
+### The Origin of Life as the Origin of Biological Persistence: Molecular Darwinitis, the Category Jump, and the Soft Problem of Life
+
+Podlutsky A (2026). *Life 17(1):40 (Hypothesis)*. [doi:10.3390/life0004733354](https://doi.org/10.3390/life0004733354). `podlutsky-2026-persistence-soft-problem` · context · full text · touches #6, #8, #23
+
+- **Question.** Is self-maintained persistence a separate thing to explain in the origin of life, rather than something that follows once complex chemistry is assembled?
+- **Tried.** Names two conceptual errors: 'Molecular Darwinitis' (applying survival, fitness and selection to chemistry before biological organisation exists) and the 'Category Jump' (letting improbability or complexity stand in for a missing mechanism). Proposes that self-maintenance (conatus) grew from a measurable 'persistence bias', with an unidentified source it calls aliqon, and that primitive restoration came before replication.
+- **Method and data.** Hypothesis paper, 25 pages, no data. Box 2 gives an operational definition: a system shows persistence bias if, after a standard perturbation, it recovers its prior organisation more often or faster than a matched control with the same components and the coupling between them disrupted. Kinetic, not free-energy, framing (after Pascal and Pross). Illustrative experiments include peptide-polymer assemblies and L-, D- and racemic peptides. Read: abstract, Box 2, predictions and conclusions of the open full text.
+- **Key results.** No data. Predictions: some chemical systems should recover their prior organisation after perturbation more often than passive or dynamic baselines predict; recovery should depend on internal coupling (disrupting it should reduce or abolish recovery, strengthening it should enhance it). Stated falsifier: a consistent null, with intact coupling and no recovery beyond passive or dynamic persistence.
+- **Limits.** Single author, conceptual. 'Aliqon' is a placeholder with no proposed mechanism. The predictions are qualitative; no effect size or system is specified as decisive.
+- **Ideas for us.** Its control is the useful part: score recovery against the same parts with their coupling broken, not only against random networks. See IDEAS 21 for a knock-out recovery score on #8 planted cores, which pairs with Peng 2026 (reversible side reactions). For U5/#32 it is one more voice for restoration or metabolism before replication, but with no data.
 
 ### The history of enzyme evolution embedded in metabolism
 

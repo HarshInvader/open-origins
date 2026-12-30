@@ -204,3 +204,13 @@ Ranked by how much each one would tell us per unit of work, and by whether it be
 - **What's untested.** Whether early-step metal enrichment, if real, is separable from nucleotide-cofactor enrichment at reaction level.
 - **Open data.** The same KEGG/network-expansion tables U5 would use, annotated for nucleotide-derived cofactors (NAD(P), FAD, CoA, ATP). U5 still needs a legal full text of Goldford 2024 before sealing.
 - **Current study.** None running; U5 is ranked but blocked on that full text.
+
+## Added 2026-12-30 (paper watch)
+
+### 21. Recovery after knock-out, scored against a coupling-broken control (bears on #6/#8/#23; pairs with Peng 2026)
+
+- **Source.** Podlutsky 2026, Life 17(1):40, doi:10.3390/life0004733354 (hypothesis paper, CC BY; abstract, Box 2 and predictions read). He defines a "persistence bias" as recovery of prior organisation after a standard perturbation more often or faster than a matched control with the same components but the coupling between them broken.
+- **The idea.** In the #8 planted-core simulations, knock out part of a planted autocatalytic core and measure how often and how fast it returns. Compare it with two controls: the same species with catalysis links shuffled (coupling broken), and null RAFs of matched size. If recovery separates planted cores from both controls better than graph-only detection, recovery is a usable score; if not, it adds nothing to graph detection.
+- **What's untested.** Whether a recovery score beats graph-only detection on planted cores, with a coupling-broken control rather than only a random-network null.
+- **Open data.** Our own #8 simulation setup; Peng 2026's supplement code for reversible side reactions (see the peng-2026-side-reactions-autocatalysis library entry).
+- **Current study.** None running; it would revise the #8 scoring only if #8 is reopened, and needs a sealed prereg first.
