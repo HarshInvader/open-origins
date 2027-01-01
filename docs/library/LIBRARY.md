@@ -1,6 +1,6 @@
 # Open Origins paper library
 
-Generated from `library.json` on 2026-12-30. 258 papers: 172 read in full, 86 from the abstract only; 64 imported from `docs/PAPERS.csv`.
+Generated from `library.json` on 2027-01-01. 261 papers: 174 read in full, 87 from the abstract only; 64 imported from `docs/PAPERS.csv`.
 
 Relevance: **core** bears directly on a current study; **useful** feeds a step, a table or a planned test; **context** is background. Citations marked (unverified) have not been checked against the DOI record.
 
@@ -8,11 +8,11 @@ Ideas drawn from these papers are in [IDEAS.md](IDEAS.md). The same library, sea
 
 ## Topics
 - [Building blocks](#building-blocks) (31)
-- [From space](#from-space) (16)
+- [From space](#from-space) (17)
 - [LUCA and the tree of life](#luca-and-the-tree-of-life) (49)
 - [RNA world](#rna-world) (74)
-- [Telling life apart](#telling-life-apart) (33)
-- [Vents and first cells](#vents-and-first-cells) (55)
+- [Telling life apart](#telling-life-apart) (34)
+- [Vents and first cells](#vents-and-first-cells) (56)
 
 ## Papers that bear on a current study's plan
 
@@ -406,6 +406,17 @@ Koga, Oba, Takano, Naraoka et al. (2026). *Nature Astronomy 10:655-663*. [doi:10
 - **Key results.** All five canonical nucleobases in Ryugu; near-equal purines and pyrimidines; purine/pyrimidine ratio falls with ammonia across Ryugu, Bennu and Orgueil.
 - **Limits.** Full text: The ammonia trend is a correlation (R2 = 0.89) across four samples (two Ryugu, Bennu, Orgueil), with ammonia measured in other aggregate samples; the ammonia effect has not been tested experimentally. Murchison is purine-rich and Bennu/Orgueil pyrimidine-rich; nucleobases are at pmol/g levels.
 - **Ideas for us.** Already in the paper ledger (docs/PAPERS.csv).
+
+### Organic complexity in UV-irradiated CH3OH:NH3 ice residues
+
+Maney MA, Rajappan M, Lotem N, Eiler JM, Oberg KI (2026). *arXiv 2612.49240 (astro-ph.EP); the manuscript header says accepted 2026-11-07 in an AAS journal*. [doi:10.48550/arXiv.2612.49240](https://doi.org/10.48550/arXiv.2612.49240). `maney-2026-uv-ice-residue-amino-formulas` · useful · full text · touches #21
+
+- **Question.** What refractory organics does UV photochemistry make in ammonia-rich interstellar ice analogs, and how do they compare with meteorite and asteroid organics?
+- **Tried.** Interstellar and protostellar ice photochemistry as a source of the nitrogen-rich organics, including amino acids, later found in carbonaceous chondrites and returned asteroid samples.
+- **Method and data.** New SPACEMOUSE setup. Methanol-ammonia ices irradiated with UV (doses of 15-23 photons per molecule), with isotopically labelled mixtures to confirm C and N assignments, then warmed; residues analysed ex situ by high-resolution Orbitrap mass spectrometry, with and without formic acid (FA). Only peaks more than 100 times the blank were kept. Data and scripts are open on Zenodo (10.5281/zenodo.25025560).
+- **Key results.** About 45% of detected peaks were assigned formulas on average, 1,359 unique formulas across residues S1-S3. Residues were enriched in N and depleted in O relative to the ice (C/O:H/C:N/C 1.0:5.0:0.3 in the ice, 5.1:1.9:0.5 in the residue), dominated by hexamethylenetetramine (HMT) and related compounds. Seventeen formulas were consistent with amino acids, covering fifteen of the twenty proteinogenic amino acids, including arginine, asparagine and a C7 amino acid not reported before in ice analogs; eleven overlap formulas reported from Bennu.
+- **Limits.** Formula-level only: structural isomers cannot be told apart, so 'consistent with an amino acid' is not an identification. No abundances or yields for the amino acid candidates. One ice composition (no water, no HCN). The authors expect parent-body processing to modify any inherited products.
+- **Ideas for us.** For #21's 'from space' feedstock list: this widens what an ice route can plausibly supply, but only as formulas, so score it as a qualitative possibility with no yield, as with Hopkinson 2026. The open Zenodo formula lists could be compared with other residue or meteorite formula sets if a study ever needs an ice-versus-parent-body check.
 
 ### Hydrolyzed Hazes on Water-rich Exoplanets: Composition and Prebiotic Chemistry
 
@@ -2158,6 +2169,17 @@ Riekeles M, Dannenmann M, Heinz J, Vilović I, de Vera J, Klenner F (2026). *Com
 - **Limits.** Abstract only: nature.com returned 502 to our requests; metadata and CC BY licence confirmed through Crossref. A terminology framework; it gives no test.
 - **Ideas for us.** Terminology for #22 and #7: assembly index sits under 'building-block complexity', and any claim we make about it should say how agnostic it is on this scale rather than calling it agnostic outright.
 
+### Testing False Positive Biosignature Scenarios with the Habitable Worlds Observatory
+
+Schwieterman EW, Krissansen-Totton J, Lustig-Yaeger J, Ranjan S, Hinkel N, Mamajek E, Arney G, Kopparapu R, Meadows V, Olson S, Parenteau N (2026). *arXiv 2612.48967 (astro-ph.IM); HWO science case, Astronomical Society of the Pacific volume*. [doi:10.48550/arXiv.2612.48967](https://doi.org/10.48550/arXiv.2612.48967). `schwieterman-2026-hwo-abiotic-o2-controls` · context · full text · touches #22
+
+- **Question.** How common are abiotic processes that make detectable O2 or O3 on rocky exoplanets, and how could the Habitable Worlds Observatory find out?
+- **Tried.** Use non-habitable planets (the 'Venus Zone', or planets shown dry by their spectra) as a control sample: if abiotic O2 is rare there, O2 on habitable candidates is more credible; if common, stricter context is needed.
+- **Method and data.** Mission science-case paper from the Living Worlds Working Group; no new observations. States the needed measurements (O3, pO2 via O2-O2 collision-induced absorption, H2O, CO2, surface pressure, albedo, orbit) and a sample-size formula for constraining an occurrence rate at a given confidence.
+- **Key results.** No data. Identifies near-UV sensitivity (0.25-0.40 micron) as the key capability for detecting O3 on O2-rich Venus Zone planets, because shorter wavelengths give a better inner working angle and so a larger yield. The main sample it supplements is the roughly 25 exoEarth candidates recommended by Astro2020.
+- **Limits.** A proposal for future observations; predictions depend on telescope design choices not yet fixed. Bears on exoplanet oxygen biosignatures, not on molecular life-detection measures.
+- **Ideas for us.** The design logic matches ours: measure the false-positive rate of a life signal on a sample that cannot be alive before trusting it on candidates. For #22 (telling life apart by molecular measures), it is one more argument for scoring any marker against abiotic controls drawn from the same kind of sample.
+
 ### Ultraviolet-driven Atmospheric Degeneracies Challenge Conventional Biosignature Frameworks for Terrestrial Planets with Ultracool M Dwarf Hosts: an Archean-analog TRAPPIST-1 e Case Study
 
 Sneed E, Schwieterman E, Peacock S, Wogan N, Lyons T (2026). *The Astrophysical Journal*. [doi:10.3847/1538-4357/aeb937](https://doi.org/10.3847/1538-4357/aeb937). `sneed-2026-trappist1e-uv-degeneracies` · context · full text
@@ -2635,6 +2657,17 @@ Matthäus F, Salazar C, Ebenhöh O (2008). *PLoS Comput. Biol. 4:e1000049*. [doi
 - **Key results.** 'most of the resulting consensus scopes overlap or are fully contained in others, revealing a hierarchical ordering of metabolites'; concluded to be 'an intrinsic characteristic of the metabolic network itself'.
 - **Limits.** Randomises seed sets, never the network; scopes need no autocatalysis.
 - **Ideas for us.** T14 (sealed, 2026-11-25, experiments/t14_autocatalytic_tiers/T14_RESULTS.md): the closest earlier work. T14 adds the network null it lacked: for SDAS tiers (which also need self-maintenance) the nesting does not survive degree-preserving rewiring, which supports its 'intrinsic' reading for KEGG.
+
+### Self-Assembly Versatility of N-Acyl Amino Acids
+
+Wang A, Dong S, Zhang M, Lanza A, Liu S, Guo Z, Li Q, Tan J (2027). *Journal of Peptide Science*. [doi:10.1002/psc.70167](https://doi.org/10.1002/psc.70167). `wang-2027-n-acyl-amino-acid-self-assembly` · context · abstract only · touches #4, #5
+
+- **Question.** How do amino acid side chains change the self-assembly of prebiotically plausible N-acyl amino acid amphiphiles?
+- **Tried.** N-acyl amino acids, formed from simple fatty acids and amino acids under abiotic conditions, as hybrid amphiphiles that could have given early assemblies more structural and functional variety.
+- **Method and data.** Self-assembly of three N-octanoyl amino acids (glycine, L-threonine, L-phenylalanine) compared. Abstract only (subscription journal); methods beyond this are not known to us.
+- **Key results.** (abstract only) The three differ markedly in aggregation propensity and form distinct higher-order structures. No numbers are given in the abstract.
+- **Limits.** Abstract only. Three compounds, one chain length; no test under prebiotic salt, pH or divalent-cation conditions is described in the abstract.
+- **Ideas for us.** Context for the membrane compatibility rules in #4/#5: side-chain identity changes assembly, so a single 'fatty acid membrane' entry may hide variation. Check the full text if it becomes open before using it as a rule input.
 
 ### Selection for propagule formation in prebiotic chemical ecosystems
 
